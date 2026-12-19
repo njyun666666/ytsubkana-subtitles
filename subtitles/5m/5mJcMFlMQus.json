@@ -1,0 +1,594 @@
+{
+  "videoId": "5mJcMFlMQus",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.36,
+      "end": 4.52,
+      "text": "明日は甲信地方で朝から雪が降るでしょう。",
+      "zhTW": "明天甲信地區從早上開始就會下雪。",
+      "rubySegments": [
+        {
+          "surface": "明日",
+          "reading": "あした",
+          "pos": "名詞",
+          "gloss": "明天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "甲信地方",
+          "reading": "こうしんちほう",
+          "pos": "名詞",
+          "gloss": "甲信地區（山梨、長野）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "朝",
+          "reading": "あさ",
+          "pos": "名詞",
+          "gloss": "早上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "雪",
+          "reading": "ゆき",
+          "pos": "名詞",
+          "gloss": "雪",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "降",
+          "reading": "ふ",
+          "pos": "動詞",
+          "gloss": "下（雨、雪）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "るでしょう。"
+        }
+      ]
+    },
+    {
+      "start": 4.52,
+      "end": 8.64,
+      "text": "関東でも日中は雨や雪が降り、山沿い",
+      "zhTW": "關東地區白天也會下雨或下雪，山區一帶",
+      "rubySegments": [
+        {
+          "surface": "関東",
+          "reading": "かんとう",
+          "pos": "名詞",
+          "gloss": "關東地區",
+          "aiHighlight": false
+        },
+        {
+          "surface": "でも"
+        },
+        {
+          "surface": "日中",
+          "reading": "にっちゅう",
+          "pos": "名詞",
+          "gloss": "白天、日間",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "雨",
+          "reading": "あめ",
+          "pos": "名詞",
+          "gloss": "雨",
+          "aiHighlight": false
+        },
+        {
+          "surface": "や"
+        },
+        {
+          "surface": "雪",
+          "reading": "ゆき",
+          "pos": "名詞",
+          "gloss": "雪",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "降",
+          "reading": "ふ",
+          "pos": "動詞",
+          "gloss": "下（雨、雪）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り、"
+        },
+        {
+          "surface": "山沿",
+          "reading": "やまぞ",
+          "pos": "名詞",
+          "gloss": "沿山一帶、山區",
+          "aiHighlight": true
+        },
+        {
+          "surface": "い"
+        }
+      ]
+    },
+    {
+      "start": 8.64,
+      "end": 11.96,
+      "text": "から次第に雪の範囲が広がりそうです。",
+      "zhTW": "降雪範圍將逐漸擴大。",
+      "rubySegments": [
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "次第",
+          "reading": "しだい",
+          "pos": "副詞",
+          "gloss": "逐漸、漸漸",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "雪",
+          "reading": "ゆき",
+          "pos": "名詞",
+          "gloss": "雪",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "範囲",
+          "reading": "はんい",
+          "pos": "名詞",
+          "gloss": "範圍",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "広",
+          "reading": "ひろ",
+          "pos": "動詞",
+          "gloss": "擴大、蔓延",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がりそうです。"
+        }
+      ]
+    },
+    {
+      "start": 11.96,
+      "end": 15.56,
+      "text": "夕方以降は平地でもみぞれや雪に変わり、",
+      "zhTW": "傍晚以後平地也會轉為雨夾雪或降雪，",
+      "rubySegments": [
+        {
+          "surface": "夕方以降",
+          "reading": "ゆうがたいこう",
+          "pos": "名詞",
+          "gloss": "傍晚以後",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "平地",
+          "reading": "へいち",
+          "pos": "名詞",
+          "gloss": "平地",
+          "aiHighlight": true
+        },
+        {
+          "surface": "でもみぞれや"
+        },
+        {
+          "surface": "雪",
+          "reading": "ゆき",
+          "pos": "名詞",
+          "gloss": "雪",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "変",
+          "reading": "か",
+          "pos": "動詞",
+          "gloss": "轉變、變成",
+          "aiHighlight": false
+        },
+        {
+          "surface": "わり、"
+        }
+      ]
+    },
+    {
+      "start": 15.56,
+      "end": 19.04,
+      "text": "都心周辺でも月曜日の朝にかけて雪が降り",
+      "zhTW": "東京都心周邊直到週一早上也會持續下雪",
+      "rubySegments": [
+        {
+          "surface": "都心周辺",
+          "reading": "としんしゅうへん",
+          "pos": "名詞",
+          "gloss": "都心周邊（市中心一帶）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "でも"
+        },
+        {
+          "surface": "月曜日",
+          "reading": "げつようび",
+          "pos": "名詞",
+          "gloss": "星期一",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "朝",
+          "reading": "あさ",
+          "pos": "名詞",
+          "gloss": "早上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "にかけて"
+        },
+        {
+          "surface": "雪",
+          "reading": "ゆき",
+          "pos": "名詞",
+          "gloss": "雪",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "降",
+          "reading": "ふ",
+          "pos": "動詞",
+          "gloss": "下（雨、雪）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        }
+      ]
+    },
+    {
+      "start": 19.04,
+      "end": 22.88,
+      "text": "そうです。明日夕方から明後日夕方にかけ",
+      "zhTW": "從明天傍晚到後天傍晚，",
+      "rubySegments": [
+        {
+          "surface": "そうです。"
+        },
+        {
+          "surface": "明日",
+          "reading": "あした",
+          "pos": "名詞",
+          "gloss": "明天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "夕方",
+          "reading": "ゆうがた",
+          "pos": "名詞",
+          "gloss": "傍晚",
+          "aiHighlight": false
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "明後日",
+          "reading": "あさって",
+          "pos": "名詞",
+          "gloss": "後天",
+          "aiHighlight": true
+        },
+        {
+          "surface": "夕方",
+          "reading": "ゆうがた",
+          "pos": "名詞",
+          "gloss": "傍晚",
+          "aiHighlight": false
+        },
+        {
+          "surface": "にかけ"
+        }
+      ]
+    },
+    {
+      "start": 22.88,
+      "end": 27.48,
+      "text": "ての予想降雪量は、関東北部の山地と箱根",
+      "zhTW": "預估降雪量為：關東北部山區及箱根",
+      "rubySegments": [
+        {
+          "surface": "ての"
+        },
+        {
+          "surface": "予想降雪量",
+          "reading": "よそうこうせつりょう",
+          "pos": "名詞",
+          "gloss": "預估降雪量",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は、"
+        },
+        {
+          "surface": "関東北部",
+          "reading": "かんとうほくぶ",
+          "pos": "名詞",
+          "gloss": "關東北部",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "山地",
+          "reading": "さんち",
+          "pos": "名詞",
+          "gloss": "山區、山地",
+          "aiHighlight": true
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "箱根",
+          "reading": "はこね",
+          "pos": "名詞",
+          "gloss": "箱根（地名）",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 27.48,
+      "end": 32.88,
+      "text": "から多摩・秩父地方、甲信で20cm、関東の平地で",
+      "zhTW": "至多摩・秩父地區與甲信約 20 公分，關東平地約",
+      "rubySegments": [
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "多摩",
+          "reading": "たま",
+          "pos": "名詞",
+          "gloss": "多摩（東京都西部地區）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "・"
+        },
+        {
+          "surface": "秩父地方",
+          "reading": "ちちぶちほう",
+          "pos": "名詞",
+          "gloss": "秩父地區（埼玉縣西部）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "、"
+        },
+        {
+          "surface": "甲信",
+          "reading": "こうしん",
+          "pos": "名詞",
+          "gloss": "甲信地區",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で20cm、"
+        },
+        {
+          "surface": "関東",
+          "reading": "かんとう",
+          "pos": "名詞",
+          "gloss": "關東地區",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "平地",
+          "reading": "へいち",
+          "pos": "名詞",
+          "gloss": "平地",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        }
+      ]
+    },
+    {
+      "start": 32.88,
+      "end": 36.2,
+      "text": "7cmとなっています。また東京23区で",
+      "zhTW": "7 公分。另外，東京 23 區也",
+      "rubySegments": [
+        {
+          "surface": "7cmとなっています。また"
+        },
+        {
+          "surface": "東京",
+          "reading": "とうきょう",
+          "pos": "名詞",
+          "gloss": "東京",
+          "aiHighlight": false
+        },
+        {
+          "surface": "23"
+        },
+        {
+          "surface": "区",
+          "reading": "く",
+          "pos": "名詞",
+          "gloss": "區（行政區）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        }
+      ]
+    },
+    {
+      "start": 36.2,
+      "end": 39.72,
+      "text": "も5cmの降雪が予想され、積もるところが",
+      "zhTW": "預估會有 5 公分的降雪，部分地區可能出現積雪。",
+      "rubySegments": [
+        {
+          "surface": "も5cmの"
+        },
+        {
+          "surface": "降雪",
+          "reading": "こうせつ",
+          "pos": "名詞",
+          "gloss": "降雪",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "予想",
+          "reading": "よそう",
+          "pos": "名詞・サ変",
+          "gloss": "預估、預測",
+          "aiHighlight": true
+        },
+        {
+          "surface": "され、"
+        },
+        {
+          "surface": "積",
+          "reading": "つ",
+          "pos": "動詞",
+          "gloss": "堆積、積（雪）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "もるところが"
+        }
+      ]
+    },
+    {
+      "start": 39.72,
+      "end": 43.16,
+      "text": "ありそうです。大雪や路面の凍結による",
+      "zhTW": "請留意因大雪及路面結冰所導致的",
+      "rubySegments": [
+        {
+          "surface": "ありそうです。"
+        },
+        {
+          "surface": "大雪",
+          "reading": "おおゆき",
+          "pos": "名詞",
+          "gloss": "大雪",
+          "aiHighlight": true
+        },
+        {
+          "surface": "や"
+        },
+        {
+          "surface": "路面",
+          "reading": "ろめん",
+          "pos": "名詞",
+          "gloss": "路面",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "凍結",
+          "reading": "とうけつ",
+          "pos": "名詞・サ変",
+          "gloss": "結冰、凍結",
+          "aiHighlight": true
+        },
+        {
+          "surface": "による"
+        }
+      ]
+    },
+    {
+      "start": 43.16,
+      "end": 48.76,
+      "text": "交通障害に十分注意が必要です。",
+      "zhTW": "交通受阻與障礙，務必多加小心。",
+      "rubySegments": [
+        {
+          "surface": "交通障害",
+          "reading": "こうつうしょうがい",
+          "pos": "名詞",
+          "gloss": "交通障礙、交通受阻",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "十分注意",
+          "reading": "じゅうぶんちゅうい",
+          "pos": "名詞・サ変",
+          "gloss": "充分注意",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "必要",
+          "reading": "ひつよう",
+          "pos": "形容動詞",
+          "gloss": "必要",
+          "aiHighlight": false
+        },
+        {
+          "surface": "です。"
+        }
+      ]
+    }
+  ]
+}
