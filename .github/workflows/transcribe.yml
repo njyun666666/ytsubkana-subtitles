@@ -92,6 +92,7 @@ jobs:
           trap 'rm -rf "$WORK_DIR"' EXIT
 
           YT_DLP_ARGS=(
+            --js-runtimes node
             -f "bestaudio/best"
             --no-playlist
             --extract-audio
