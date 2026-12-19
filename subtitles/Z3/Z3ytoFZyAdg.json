@@ -1,0 +1,2518 @@
+{
+  "videoId": "Z3ytoFZyAdg",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.12,
+      "end": 3.64,
+      "text": "新千歳空港行きの直行バスが到着しま",
+      "zhTW": "開往新千歲機場的直達巴士抵達了。",
+      "rubySegments": [
+        {
+          "surface": "新千歳空港",
+          "reading": "しんちとせくうこう",
+          "pos": "名詞",
+          "gloss": "新千歲機場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "行きの"
+        },
+        {
+          "surface": "直行バス",
+          "reading": "ちょっこうばす",
+          "pos": "名詞",
+          "gloss": "直達巴士",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "到着",
+          "reading": "とうちゃく",
+          "pos": "名詞・サ変",
+          "gloss": "抵達",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しま"
+        }
+      ]
+    },
+    {
+      "start": 3.64,
+      "end": 6.44,
+      "text": "した。え、これからたくさんの方の観光客",
+      "zhTW": "嗯，接下來將載著許多觀光客的",
+      "rubySegments": [
+        {
+          "surface": "した。え、これからたくさんの"
+        },
+        {
+          "surface": "方",
+          "reading": "かた",
+          "pos": "名詞",
+          "gloss": "位（敬稱）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 6.44,
+      "end": 10.8,
+      "text": "の荷物を乗せて空港へと向かいます。",
+      "zhTW": "行李前往機場。",
+      "rubySegments": [
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "荷物",
+          "reading": "にもつ",
+          "pos": "名詞",
+          "gloss": "行李",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭載、載運",
+          "aiHighlight": false
+        },
+        {
+          "surface": "せて"
+        },
+        {
+          "surface": "空港",
+          "reading": "くうこう",
+          "pos": "名詞",
+          "gloss": "機場",
+          "aiHighlight": false
+        },
+        {
+          "surface": "へと"
+        },
+        {
+          "surface": "向",
+          "reading": "む",
+          "pos": "動詞",
+          "gloss": "前往",
+          "aiHighlight": false
+        },
+        {
+          "surface": "かいます。"
+        }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 13.44,
+      "text": "今日新たに設けられたのは札幌",
+      "zhTW": "今天新設立的是從札幌",
+      "rubySegments": [
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "新",
+          "reading": "あら",
+          "pos": "形容動詞",
+          "gloss": "新的",
+          "aiHighlight": true
+        },
+        {
+          "surface": "たに"
+        },
+        {
+          "surface": "設",
+          "reading": "もう",
+          "pos": "動詞",
+          "gloss": "設立、設置",
+          "aiHighlight": true
+        },
+        {
+          "surface": "けられたのは"
+        },
+        {
+          "surface": "札幌",
+          "reading": "さっぽろ",
+          "pos": "名詞",
+          "gloss": "札幌（地名）",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 13.44,
+      "end": 16.64,
+      "text": "すすきのから新千歳空港へ結ぶ直行便",
+      "zhTW": "薄野連結至新千歲機場的直達班次",
+      "rubySegments": [
+        {
+          "surface": "すすきのから"
+        },
+        {
+          "surface": "新千歳空港",
+          "reading": "しんちとせくうこう",
+          "pos": "名詞",
+          "gloss": "新千歲機場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "へ"
+        },
+        {
+          "surface": "結",
+          "reading": "むす",
+          "pos": "動詞",
+          "gloss": "連結",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ぶ"
+        },
+        {
+          "surface": "直行便",
+          "reading": "ちょっこうびん",
+          "pos": "名詞",
+          "gloss": "直達班次",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 16.64,
+      "end": 17.7,
+      "text": "です。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "です。"
+        }
+      ]
+    },
+    {
+      "start": 17.7,
+      "end": 20.96,
+      "text": "今日も朝早くから停留所に並んでいた多く",
+      "zhTW": "今天一大早也在站牌排隊的許多",
+      "rubySegments": [
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "も"
+        },
+        {
+          "surface": "朝早",
+          "reading": "あさはや",
+          "pos": "副詞",
+          "gloss": "一大早",
+          "aiHighlight": false
+        },
+        {
+          "surface": "くから"
+        },
+        {
+          "surface": "停留所",
+          "reading": "ていりゅうじょ",
+          "pos": "名詞",
+          "gloss": "車站、站牌",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "並",
+          "reading": "なら",
+          "pos": "動詞",
+          "gloss": "排隊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "んでいた"
+        },
+        {
+          "surface": "多",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "許多",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 20.96,
+      "end": 24.23,
+      "text": "の観光客などが次々とバスへ乗り込んで",
+      "zhTW": "觀光客等乘客接連登上巴士。",
+      "rubySegments": [
+        {
+          "surface": "くの"
+        },
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "などが"
+        },
+        {
+          "surface": "次々",
+          "reading": "つぎつぎ",
+          "pos": "副詞",
+          "gloss": "接連、陸續",
+          "aiHighlight": true
+        },
+        {
+          "surface": "とバスへ"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "込",
+          "reading": "こ",
+          "pos": "動詞",
+          "gloss": "進入（複合動詞）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "んで"
+        }
+      ]
+    },
+    {
+      "start": 24.23,
+      "end": 27.24,
+      "text": "いきました。この直行便が設けら",
+      "zhTW": "設立這個直達班次的",
+      "rubySegments": [
+        {
+          "surface": "いきました。この"
+        },
+        {
+          "surface": "直行便",
+          "reading": "ちょっこうびん",
+          "pos": "名詞",
+          "gloss": "直達班次",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "設",
+          "reading": "もう",
+          "pos": "動詞",
+          "gloss": "設立",
+          "aiHighlight": true
+        },
+        {
+          "surface": "けら"
+        }
+      ]
+    },
+    {
+      "start": 27.24,
+      "end": 30.44,
+      "text": "れた理由は乗車できないケースが発生し",
+      "zhTW": "原因是發生了無法上車的情況",
+      "rubySegments": [
+        {
+          "surface": "れた"
+        },
+        {
+          "surface": "理由",
+          "reading": "りゆう",
+          "pos": "名詞",
+          "gloss": "理由、原因",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "乗車",
+          "reading": "じょうしゃ",
+          "pos": "名詞・サ変",
+          "gloss": "乘車、上車",
+          "aiHighlight": true
+        },
+        {
+          "surface": "できないケースが"
+        },
+        {
+          "surface": "発生",
+          "reading": "はっせい",
+          "pos": "名詞・サ変",
+          "gloss": "發生",
+          "aiHighlight": true
+        },
+        {
+          "surface": "し"
+        }
+      ]
+    },
+    {
+      "start": 30.44,
+      "end": 33.2,
+      "text": "ていたことです。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "ていたことです。"
+        }
+      ]
+    },
+    {
+      "start": 33.2,
+      "end": 37.36,
+      "text": "こちら新千歳空港行きのバス停なんですが",
+      "zhTW": "這裡是開往新千歲機場的巴士站牌，",
+      "rubySegments": [
+        {
+          "surface": "こちら"
+        },
+        {
+          "surface": "新千歳空港",
+          "reading": "しんちとせくうこう",
+          "pos": "名詞",
+          "gloss": "新千歲機場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "行きの"
+        },
+        {
+          "surface": "バス停",
+          "reading": "ばすてい",
+          "pos": "名詞",
+          "gloss": "公車站牌",
+          "aiHighlight": false
+        },
+        {
+          "surface": "なんですが"
+        }
+      ]
+    },
+    {
+      "start": 37.36,
+      "end": 41.68,
+      "text": "観光客を中心に20人以上多くの人が並",
+      "zhTW": "以觀光客為主，有 20 多人排隊",
+      "rubySegments": [
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "中心",
+          "reading": "ちゅうしん",
+          "pos": "名詞",
+          "gloss": "中心、為主",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に20"
+        },
+        {
+          "surface": "人以上",
+          "reading": "にんいじょう",
+          "pos": "名詞",
+          "gloss": "人以上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "多",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "許多",
+          "aiHighlight": false
+        },
+        {
+          "surface": "くの"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "pos": "名詞",
+          "gloss": "人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "並",
+          "reading": "なら",
+          "pos": "動詞",
+          "gloss": "排隊",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 41.68,
+      "end": 44.56,
+      "text": "んでいます。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "んでいます。"
+        }
+      ]
+    },
+    {
+      "start": 44.56,
+      "end": 48.08,
+      "text": "おととい朝のすすきの停留所です。",
+      "zhTW": "這是前天早上的薄野站牌。",
+      "rubySegments": [
+        {
+          "surface": "おととい"
+        },
+        {
+          "surface": "朝",
+          "reading": "あさ",
+          "pos": "名詞",
+          "gloss": "早上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "のすすきの"
+        },
+        {
+          "surface": "停留所",
+          "reading": "ていりゅうじょ",
+          "pos": "名詞",
+          "gloss": "站牌",
+          "aiHighlight": true
+        },
+        {
+          "surface": "です。"
+        }
+      ]
+    },
+    {
+      "start": 48.08,
+      "end": 51.36,
+      "text": "寒さに凍えながらバスの到着を待っていた",
+      "zhTW": "在寒風中凍著等待巴士抵達的",
+      "rubySegments": [
+        {
+          "surface": "寒",
+          "reading": "さむ",
+          "pos": "名詞",
+          "gloss": "寒冷",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さに"
+        },
+        {
+          "surface": "凍",
+          "reading": "こご",
+          "pos": "動詞",
+          "gloss": "凍僵、受凍",
+          "aiHighlight": true
+        },
+        {
+          "surface": "えながらバスの"
+        },
+        {
+          "surface": "到着",
+          "reading": "とうちゃく",
+          "pos": "名詞・サ変",
+          "gloss": "抵達",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "待",
+          "reading": "ま",
+          "pos": "動詞",
+          "gloss": "等待",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っていた"
+        }
+      ]
+    },
+    {
+      "start": 51.36,
+      "end": 54.24,
+      "text": "観光客たち。",
+      "zhTW": "觀光客們。",
+      "rubySegments": [
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "たち。"
+        }
+      ]
+    },
+    {
+      "start": 54.24,
+      "end": 57.6,
+      "text": "次々と荷物を積んでバスに乗っていきます",
+      "zhTW": "陸續搬上行李搭上巴士，",
+      "rubySegments": [
+        {
+          "surface": "次々",
+          "reading": "つぎつぎ",
+          "pos": "副詞",
+          "gloss": "陸續、接連",
+          "aiHighlight": true
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "荷物",
+          "reading": "にもつ",
+          "pos": "名詞",
+          "gloss": "行李",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "積",
+          "reading": "つ",
+          "pos": "動詞",
+          "gloss": "裝載、搬上",
+          "aiHighlight": true
+        },
+        {
+          "surface": "んでバスに"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っていきます"
+        }
+      ]
+    },
+    {
+      "start": 57.6,
+      "end": 59.64,
+      "text": "が",
+      "zhTW": "但是……",
+      "rubySegments": [
+        {
+          "surface": "が"
+        }
+      ]
+    },
+    {
+      "start": 60.52,
+      "end": 63.32,
+      "text": "おそらく10人ほどでしょうか。10人",
+      "zhTW": "大概有 10 人左右吧。10 人",
+      "rubySegments": [
+        {
+          "surface": "おそらく10"
+        },
+        {
+          "surface": "人",
+          "reading": "にん",
+          "pos": "名詞",
+          "gloss": "人（量詞）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ほどでしょうか。10"
+        },
+        {
+          "surface": "人",
+          "reading": "にん",
+          "pos": "名詞",
+          "gloss": "人（量詞）",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 63.32,
+      "end": 66.6,
+      "text": "ほどは乗れましたが",
+      "zhTW": "左右順利上車了，但",
+      "rubySegments": [
+        {
+          "surface": "ほどは"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れましたが"
+        }
+      ]
+    },
+    {
+      "start": 66.6,
+      "end": 70.28,
+      "text": "残りの列見てみますと",
+      "zhTW": "看看剩下的排隊人龍，",
+      "rubySegments": [
+        {
+          "surface": "残",
+          "reading": "のこ",
+          "pos": "名詞",
+          "gloss": "剩餘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "りの"
+        },
+        {
+          "surface": "列",
+          "reading": "れつ",
+          "pos": "名詞",
+          "gloss": "隊伍、列",
+          "aiHighlight": false
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "pos": "動詞",
+          "gloss": "看",
+          "aiHighlight": false
+        },
+        {
+          "surface": "てみますと"
+        }
+      ]
+    },
+    {
+      "start": 70.28,
+      "end": 75.76,
+      "text": "あ、これだけ乗れていない人がいますね。",
+      "zhTW": "啊，有這麼多人沒能上車呢。",
+      "rubySegments": [
+        {
+          "surface": "あ、これだけ"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れていない"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "pos": "名詞",
+          "gloss": "人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がいますね。"
+        }
+      ]
+    },
+    {
+      "start": 76.88,
+      "end": 79.68,
+      "text": "バスに乗りきれず見送る観光客の",
+      "zhTW": "可以看到因擠不上巴士而只好目送車子離開的觀光客",
+      "rubySegments": [
+        {
+          "surface": "バスに"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "りきれず"
+        },
+        {
+          "surface": "見送",
+          "reading": "みおく",
+          "pos": "動詞",
+          "gloss": "目送",
+          "aiHighlight": true
+        },
+        {
+          "surface": "る"
+        },
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        }
+      ]
+    },
+    {
+      "start": 79.68,
+      "end": 84.32,
+      "text": "姿などが見られました。札幌と新千歳空港",
+      "zhTW": "身影。連結札幌與新千歲機場",
+      "rubySegments": [
+        {
+          "surface": "姿",
+          "reading": "すがた",
+          "pos": "名詞",
+          "gloss": "身影、姿態",
+          "aiHighlight": false
+        },
+        {
+          "surface": "などが"
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "pos": "動詞",
+          "gloss": "看見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "られました。"
+        },
+        {
+          "surface": "札幌",
+          "reading": "さっぽろ",
+          "pos": "名詞",
+          "gloss": "札幌",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "新千歳空港",
+          "reading": "しんちとせくうこう",
+          "pos": "名詞",
+          "gloss": "新千歲機場",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 84.32,
+      "end": 87.64,
+      "text": "を結ぶ連絡バスは北海道中央バス",
+      "zhTW": "的接駁巴士由北海道中央巴士",
+      "rubySegments": [
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "結",
+          "reading": "むす",
+          "pos": "動詞",
+          "gloss": "連結",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ぶ"
+        },
+        {
+          "surface": "連絡バス",
+          "reading": "れんらくばす",
+          "pos": "名詞",
+          "gloss": "接駁巴士",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "北海道中央",
+          "reading": "ほっかいどうちゅうおう",
+          "pos": "名詞",
+          "gloss": "北海道中央",
+          "aiHighlight": false
+        },
+        {
+          "surface": "バス"
+        }
+      ]
+    },
+    {
+      "start": 87.64,
+      "end": 92.0,
+      "text": "と北都交通の2社がここ数年毎年本数を増",
+      "zhTW": "與北都交通這 2 家公司近幾年每年增加班次，",
+      "rubySegments": [
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "北都交通",
+          "reading": "ほくとこうつう",
+          "pos": "名詞",
+          "gloss": "北都交通",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の2"
+        },
+        {
+          "surface": "社",
+          "reading": "しゃ",
+          "pos": "名詞",
+          "gloss": "家（公司）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がここ"
+        },
+        {
+          "surface": "数年",
+          "reading": "すうねん",
+          "pos": "名詞",
+          "gloss": "幾年",
+          "aiHighlight": false
+        },
+        {
+          "surface": "毎年",
+          "reading": "まいとし",
+          "pos": "名詞",
+          "gloss": "每年",
+          "aiHighlight": false
+        },
+        {
+          "surface": "本数",
+          "reading": "ほんすう",
+          "pos": "名詞",
+          "gloss": "班次數量",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "増",
+          "reading": "ふ",
+          "pos": "動詞",
+          "gloss": "增加",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 92.0,
+      "end": 94.64,
+      "text": "やしていましたが外国からの観光",
+      "zhTW": "但以外國觀光",
+      "rubySegments": [
+        {
+          "surface": "やしていましたが"
+        },
+        {
+          "surface": "外国",
+          "reading": "がいこく",
+          "pos": "名詞",
+          "gloss": "外國",
+          "aiHighlight": false
+        },
+        {
+          "surface": "からの"
+        },
+        {
+          "surface": "観光",
+          "reading": "かんこう",
+          "pos": "名詞",
+          "gloss": "觀光",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 94.64,
+      "end": 98.25,
+      "text": "客を中心に利用客が増加し冬を中心",
+      "zhTW": "客為主的搭乘人數不斷增加，以冬季為主",
+      "rubySegments": [
+        {
+          "surface": "客",
+          "reading": "きゃく",
+          "pos": "名詞",
+          "gloss": "旅客",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "中心",
+          "reading": "ちゅうしん",
+          "pos": "名詞",
+          "gloss": "中心",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "利用客",
+          "reading": "りようきゃく",
+          "pos": "名詞",
+          "gloss": "使用乘客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "増加",
+          "reading": "ぞうか",
+          "pos": "名詞・サ変",
+          "gloss": "增加",
+          "aiHighlight": true
+        },
+        {
+          "surface": "し"
+        },
+        {
+          "surface": "冬",
+          "reading": "ふゆ",
+          "pos": "名詞",
+          "gloss": "冬天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "中心",
+          "reading": "ちゅうしん",
+          "pos": "名詞",
+          "gloss": "中心",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 98.25,
+      "end": 102.72,
+      "text": "に混雑が深刻化していました。",
+      "zhTW": "擁擠情況日益嚴重。",
+      "rubySegments": [
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "混雑",
+          "reading": "こんざつ",
+          "pos": "名詞・サ変",
+          "gloss": "擁擠",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "深刻化",
+          "reading": "しんこくか",
+          "pos": "名詞・サ変",
+          "gloss": "惡化、日益嚴重",
+          "aiHighlight": true
+        },
+        {
+          "surface": "していました。"
+        }
+      ]
+    },
+    {
+      "start": 102.72,
+      "end": 106.2,
+      "text": "特にすすきので満席となり途中の",
+      "zhTW": "特別是在薄野就客滿了，導致中途",
+      "rubySegments": [
+        {
+          "surface": "特",
+          "reading": "とく",
+          "pos": "副詞",
+          "gloss": "特別",
+          "aiHighlight": false
+        },
+        {
+          "surface": "にすすきので"
+        },
+        {
+          "surface": "満席",
+          "reading": "まんせき",
+          "pos": "名詞",
+          "gloss": "客滿",
+          "aiHighlight": true
+        },
+        {
+          "surface": "となり"
+        },
+        {
+          "surface": "途中",
+          "reading": "とちゅう",
+          "pos": "名詞",
+          "gloss": "中途",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        }
+      ]
+    },
+    {
+      "start": 106.2,
+      "end": 109.16,
+      "text": "停留所や福住バスターミナルなどを利用",
+      "zhTW": "站牌與福住巴士總站等處的",
+      "rubySegments": [
+        {
+          "surface": "停留所",
+          "reading": "ていりゅうじょ",
+          "pos": "名詞",
+          "gloss": "站牌",
+          "aiHighlight": true
+        },
+        {
+          "surface": "や"
+        },
+        {
+          "surface": "福住",
+          "reading": "ふくずみ",
+          "pos": "名詞",
+          "gloss": "福住（地名）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "バスターミナルなどを"
+        },
+        {
+          "surface": "利用",
+          "reading": "りよう",
+          "pos": "名詞・サ変",
+          "gloss": "使用、利用",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 109.16,
+      "end": 111.8,
+      "text": "する市民から乗車できないと苦情",
+      "zhTW": "市民陸續投訴表示無法上車。",
+      "rubySegments": [
+        {
+          "surface": "する"
+        },
+        {
+          "surface": "市民",
+          "reading": "しみん",
+          "pos": "名詞",
+          "gloss": "市民",
+          "aiHighlight": false
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "乗車",
+          "reading": "じょうしゃ",
+          "pos": "名詞・サ変",
+          "gloss": "乘車",
+          "aiHighlight": true
+        },
+        {
+          "surface": "できないと"
+        },
+        {
+          "surface": "苦情",
+          "reading": "くじょう",
+          "pos": "名詞",
+          "gloss": "投訴、抱怨",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 111.8,
+      "end": 114.84,
+      "text": "が相次いでいたということです。",
+      "zhTW": "據悉投訴接連不斷。",
+      "rubySegments": [
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "相次",
+          "reading": "あいつ",
+          "pos": "動詞",
+          "gloss": "接連發生",
+          "aiHighlight": true
+        },
+        {
+          "surface": "いでいたということです。"
+        }
+      ]
+    },
+    {
+      "start": 114.84,
+      "end": 118.88,
+      "text": "時間通り来なかったりたまに乗る時に",
+      "zhTW": "有時沒有準時抵達，偶爾要搭車時",
+      "rubySegments": [
+        {
+          "surface": "時間通",
+          "reading": "じかんどお",
+          "pos": "名詞",
+          "gloss": "準時",
+          "aiHighlight": true
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "来",
+          "reading": "こ",
+          "pos": "動詞",
+          "gloss": "來",
+          "aiHighlight": false
+        },
+        {
+          "surface": "なかったりたまに"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "る"
+        },
+        {
+          "surface": "時",
+          "reading": "とき",
+          "pos": "名詞",
+          "gloss": "時候",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        }
+      ]
+    },
+    {
+      "start": 118.88,
+      "end": 123.61,
+      "text": "びっちりで次バスにしてくださいっていう",
+      "zhTW": "已經擠得滿滿的，被要求「請搭下一班」",
+      "rubySegments": [
+        {
+          "surface": "びっちりで"
+        },
+        {
+          "surface": "次",
+          "reading": "つぎ",
+          "pos": "名詞",
+          "gloss": "下一班",
+          "aiHighlight": false
+        },
+        {
+          "surface": "バスにしてくださいっていう"
+        }
+      ]
+    },
+    {
+      "start": 123.61,
+      "end": 127.97,
+      "text": "のがもうしょっちゅうですね。",
+      "zhTW": "這種事已經是家常便飯了。",
+      "rubySegments": [
+        {
+          "surface": "のがもうしょっちゅうですね。"
+        }
+      ]
+    },
+    {
+      "start": 127.97,
+      "end": 131.09,
+      "text": "こうしたことから10年ぶりに運行経路の",
+      "zhTW": "因此，睽違 10 年重新檢討運行路線，",
+      "rubySegments": [
+        {
+          "surface": "こうしたことから10"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "pos": "名詞",
+          "gloss": "年",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ぶりに"
+        },
+        {
+          "surface": "運行経路",
+          "reading": "うんこうけいろ",
+          "pos": "名詞",
+          "gloss": "運行路線",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        }
+      ]
+    },
+    {
+      "start": 131.09,
+      "end": 135.21,
+      "text": "見直しを行い新たにすすきの発の直行便は",
+      "zhTW": "新開設從薄野發車的直達班次，",
+      "rubySegments": [
+        {
+          "surface": "見直",
+          "reading": "みなお",
+          "pos": "名詞",
+          "gloss": "重新檢討",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しを"
+        },
+        {
+          "surface": "行",
+          "reading": "おこな",
+          "pos": "動詞",
+          "gloss": "進行",
+          "aiHighlight": false
+        },
+        {
+          "surface": "い"
+        },
+        {
+          "surface": "新",
+          "reading": "あら",
+          "pos": "形容動詞",
+          "gloss": "新的",
+          "aiHighlight": true
+        },
+        {
+          "surface": "たにすすきの"
+        },
+        {
+          "surface": "発",
+          "reading": "はつ",
+          "pos": "名詞",
+          "gloss": "發車、出發",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "直行便",
+          "reading": "ちょっこうびん",
+          "pos": "名詞",
+          "gloss": "直達班次",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        }
+      ]
+    },
+    {
+      "start": 135.21,
+      "end": 138.81,
+      "text": "多くの需要が見込まれる午前中に11便",
+      "zhTW": "在預期需求最高的上午時段增設 11 班。",
+      "rubySegments": [
+        {
+          "surface": "多",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "許多",
+          "aiHighlight": false
+        },
+        {
+          "surface": "くの"
+        },
+        {
+          "surface": "需要",
+          "reading": "じゅよう",
+          "pos": "名詞",
+          "gloss": "需求",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "見込",
+          "reading": "みこ",
+          "pos": "動詞",
+          "gloss": "預期、預估",
+          "aiHighlight": true
+        },
+        {
+          "surface": "まれる"
+        },
+        {
+          "surface": "午前中",
+          "reading": "ごぜんちゅう",
+          "pos": "名詞",
+          "gloss": "上午",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に11"
+        },
+        {
+          "surface": "便",
+          "reading": "びん",
+          "pos": "名詞",
+          "gloss": "班次",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 138.81,
+      "end": 140.61,
+      "text": "設けました。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "設",
+          "reading": "もう",
+          "pos": "動詞",
+          "gloss": "設置",
+          "aiHighlight": true
+        },
+        {
+          "surface": "けました。"
+        }
+      ]
+    },
+    {
+      "start": 140.61,
+      "end": 143.65,
+      "text": "国道36号線の地元のお客様が乗れない",
+      "zhTW": "我們聽到非常多國道 36 號沿線的當地旅客反映搭不上車，",
+      "rubySegments": [
+        {
+          "surface": "国道",
+          "reading": "こくどう",
+          "pos": "名詞",
+          "gloss": "國道",
+          "aiHighlight": false
+        },
+        {
+          "surface": "36"
+        },
+        {
+          "surface": "号線",
+          "reading": "ごうせん",
+          "pos": "名詞",
+          "gloss": "號線",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "地元",
+          "reading": "じもと",
+          "pos": "名詞",
+          "gloss": "當地、本地",
+          "aiHighlight": true
+        },
+        {
+          "surface": "のお"
+        },
+        {
+          "surface": "客様",
+          "reading": "きゃくさま",
+          "pos": "名詞",
+          "gloss": "旅客、客人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れない"
+        }
+      ]
+    },
+    {
+      "start": 143.65,
+      "end": 146.61,
+      "text": "といったお声を非常に多く聞かれました。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "といったお"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "pos": "名詞",
+          "gloss": "聲音、意見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "非常",
+          "reading": "ひじょう",
+          "pos": "副詞",
+          "gloss": "非常",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "多",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "多",
+          "aiHighlight": false
+        },
+        {
+          "surface": "く"
+        },
+        {
+          "surface": "聞",
+          "reading": "き",
+          "pos": "動詞",
+          "gloss": "聽到",
+          "aiHighlight": false
+        },
+        {
+          "surface": "かれました。"
+        }
+      ]
+    },
+    {
+      "start": 146.61,
+      "end": 148.17,
+      "text": "不安だ、バスに乗れないんじゃないか",
+      "zhTW": "「很不安，會不會搭不上巴士？」",
+      "rubySegments": [
+        {
+          "surface": "不安",
+          "reading": "ふあん",
+          "pos": "形容動詞",
+          "gloss": "不安",
+          "aiHighlight": true
+        },
+        {
+          "surface": "だ、バスに"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れないんじゃないか"
+        }
+      ]
+    },
+    {
+      "start": 148.17,
+      "end": 150.53,
+      "text": "といった声に、え、応えるために、え、",
+      "zhTW": "為了回應這樣的聲音，",
+      "rubySegments": [
+        {
+          "surface": "といった"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "pos": "名詞",
+          "gloss": "意見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に、え、"
+        },
+        {
+          "surface": "応",
+          "reading": "こた",
+          "pos": "動詞",
+          "gloss": "回應",
+          "aiHighlight": true
+        },
+        {
+          "surface": "えるために、え、"
+        }
+      ]
+    },
+    {
+      "start": 150.53,
+      "end": 153.73,
+      "text": "まず観光のお客様と地元のお客様はご利用を",
+      "zhTW": "首先將觀光客與當地居民的搭乘路線",
+      "rubySegments": [
+        {
+          "surface": "まず"
+        },
+        {
+          "surface": "観光",
+          "reading": "かんこう",
+          "pos": "名詞",
+          "gloss": "觀光",
+          "aiHighlight": false
+        },
+        {
+          "surface": "のお"
+        },
+        {
+          "surface": "客様",
+          "reading": "きゃくさま",
+          "pos": "名詞",
+          "gloss": "旅客",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "地元",
+          "reading": "じもと",
+          "pos": "名詞",
+          "gloss": "當地",
+          "aiHighlight": true
+        },
+        {
+          "surface": "のお"
+        },
+        {
+          "surface": "客様",
+          "reading": "きゃくさま",
+          "pos": "名詞",
+          "gloss": "旅客",
+          "aiHighlight": false
+        },
+        {
+          "surface": "はご"
+        },
+        {
+          "surface": "利用",
+          "reading": "りよう",
+          "pos": "名詞",
+          "gloss": "使用",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        }
+      ]
+    },
+    {
+      "start": 153.73,
+      "end": 156.25,
+      "text": "しっかり分けてといった狙いで、え、運行",
+      "zhTW": "明確區隔，基於這個目的開始運行。",
+      "rubySegments": [
+        {
+          "surface": "しっかり"
+        },
+        {
+          "surface": "分",
+          "reading": "わ",
+          "pos": "動詞",
+          "gloss": "區分、分開",
+          "aiHighlight": false
+        },
+        {
+          "surface": "けてといった"
+        },
+        {
+          "surface": "狙",
+          "reading": "ねら",
+          "pos": "名詞",
+          "gloss": "目的、目標",
+          "aiHighlight": true
+        },
+        {
+          "surface": "いで、え、"
+        },
+        {
+          "surface": "運行",
+          "reading": "うんこう",
+          "pos": "名詞・サ変",
+          "gloss": "運行",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 156.25,
+      "end": 158.89,
+      "text": "を始めました。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "始",
+          "reading": "はじ",
+          "pos": "動詞",
+          "gloss": "開始",
+          "aiHighlight": false
+        },
+        {
+          "surface": "めました。"
+        }
+      ]
+    },
+    {
+      "start": 158.99,
+      "end": 161.63,
+      "text": "さらに直行便はすすきの停留所",
+      "zhTW": "此外，直達班次從薄野站牌",
+      "rubySegments": [
+        {
+          "surface": "さらに"
+        },
+        {
+          "surface": "直行便",
+          "reading": "ちょっこうびん",
+          "pos": "名詞",
+          "gloss": "直達班次",
+          "aiHighlight": true
+        },
+        {
+          "surface": "はすすきの"
+        },
+        {
+          "surface": "停留所",
+          "reading": "ていりゅうじょ",
+          "pos": "名詞",
+          "gloss": "站牌",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 161.63,
+      "end": 164.59,
+      "text": "から札幌南インターを経由して空港へ",
+      "zhTW": "經由札幌南交流道前往機場，",
+      "rubySegments": [
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "札幌南",
+          "reading": "さっぽろみなみ",
+          "pos": "名詞",
+          "gloss": "札幌南",
+          "aiHighlight": false
+        },
+        {
+          "surface": "インターを"
+        },
+        {
+          "surface": "経由",
+          "reading": "けいゆ",
+          "pos": "名詞・サ変",
+          "gloss": "經由",
+          "aiHighlight": true
+        },
+        {
+          "surface": "して"
+        },
+        {
+          "surface": "空港",
+          "reading": "くうこう",
+          "pos": "名詞",
+          "gloss": "機場",
+          "aiHighlight": false
+        },
+        {
+          "surface": "へ"
+        }
+      ]
+    },
+    {
+      "start": 164.59,
+      "end": 167.07,
+      "text": "向かうことで所要時間をこれまで",
+      "zhTW": "因此所需時間比過去",
+      "rubySegments": [
+        {
+          "surface": "向",
+          "reading": "む",
+          "pos": "動詞",
+          "gloss": "前往",
+          "aiHighlight": false
+        },
+        {
+          "surface": "かうことで"
+        },
+        {
+          "surface": "所要時間",
+          "reading": "しょようじかん",
+          "pos": "名詞",
+          "gloss": "所需時間",
+          "aiHighlight": true
+        },
+        {
+          "surface": "をこれまで"
+        }
+      ]
+    },
+    {
+      "start": 167.07,
+      "end": 170.79,
+      "text": "より6分短縮し、最速で1時間2分を",
+      "zhTW": "縮短 6 分鐘，最快只需 1 小時 2 分鐘。",
+      "rubySegments": [
+        {
+          "surface": "より6"
+        },
+        {
+          "surface": "分",
+          "reading": "ぷん",
+          "pos": "名詞",
+          "gloss": "分鐘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "短縮",
+          "reading": "たんしゅく",
+          "pos": "名詞・サ変",
+          "gloss": "縮短",
+          "aiHighlight": true
+        },
+        {
+          "surface": "し、"
+        },
+        {
+          "surface": "最速",
+          "reading": "さいそく",
+          "pos": "名詞",
+          "gloss": "最快",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で1"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "pos": "名詞",
+          "gloss": "小時",
+          "aiHighlight": false
+        },
+        {
+          "surface": "2"
+        },
+        {
+          "surface": "分",
+          "reading": "ふん",
+          "pos": "名詞",
+          "gloss": "分鐘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        }
+      ]
+    },
+    {
+      "start": 170.79,
+      "end": 173.07,
+      "text": "実現。",
+      "zhTW": "實現了。",
+      "rubySegments": [
+        {
+          "surface": "実現",
+          "reading": "じつげん",
+          "pos": "名詞・サ変",
+          "gloss": "實現",
+          "aiHighlight": true
+        },
+        {
+          "surface": "。"
+        }
+      ]
+    },
+    {
+      "start": 173.19,
+      "end": 175.67,
+      "text": "また、従来のルートであった国道",
+      "zhTW": "此外，也藉此謀求原有路線國道",
+      "rubySegments": [
+        {
+          "surface": "また、"
+        },
+        {
+          "surface": "従来",
+          "reading": "じゅうらい",
+          "pos": "名詞",
+          "gloss": "原有、以往",
+          "aiHighlight": true
+        },
+        {
+          "surface": "のルートであった"
+        },
+        {
+          "surface": "国道",
+          "reading": "こくどう",
+          "pos": "名詞",
+          "gloss": "國道",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 175.67,
+      "end": 179.47,
+      "text": "36号の混雑緩和といった運行の効率化を",
+      "zhTW": "36 號擁擠緩解與運行效率提升。",
+      "rubySegments": [
+        {
+          "surface": "36"
+        },
+        {
+          "surface": "号",
+          "reading": "ごう",
+          "pos": "名詞",
+          "gloss": "號",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "混雑緩和",
+          "reading": "こんざつかんわ",
+          "pos": "名詞",
+          "gloss": "擁擠緩解",
+          "aiHighlight": true
+        },
+        {
+          "surface": "といった"
+        },
+        {
+          "surface": "運行",
+          "reading": "うんこう",
+          "pos": "名詞",
+          "gloss": "運行",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "効率化",
+          "reading": "こうりつか",
+          "pos": "名詞・サ変",
+          "gloss": "效率化",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        }
+      ]
+    },
+    {
+      "start": 179.47,
+      "end": 181.71,
+      "text": "図ります。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "図",
+          "reading": "はか",
+          "pos": "動詞",
+          "gloss": "謀求、力求",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ります。"
+        }
+      ]
+    },
+    {
+      "start": 181.71,
+      "end": 185.35,
+      "text": "運行初日の今日利用客からは期待",
+      "zhTW": "在營運首日的今天，乘客們紛紛表達期待。",
+      "rubySegments": [
+        {
+          "surface": "運行初日",
+          "reading": "うんこうしょにち",
+          "pos": "名詞",
+          "gloss": "營運首日",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "利用客",
+          "reading": "りようきゃく",
+          "pos": "名詞",
+          "gloss": "乘客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "からは"
+        },
+        {
+          "surface": "期待",
+          "reading": "きたい",
+          "pos": "名詞・サ変",
+          "gloss": "期待",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 185.35,
+      "end": 187.71,
+      "text": "の声が上がりました。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "pos": "名詞",
+          "gloss": "聲音、意見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "上",
+          "reading": "あ",
+          "pos": "動詞",
+          "gloss": "出現、響起",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がりました。"
+        }
+      ]
+    },
+    {
+      "start": 187.71,
+      "end": 189.67,
+      "text": "空港でのんびりっていうか時間が",
+      "zhTW": "可以在機場悠閒一下，感覺時間",
+      "rubySegments": [
+        {
+          "surface": "空港",
+          "reading": "くうこう",
+          "pos": "名詞",
+          "gloss": "機場",
+          "aiHighlight": false
+        },
+        {
+          "surface": "でのんびりっていうか"
+        },
+        {
+          "surface": "時間",
+          "reading": "じかん",
+          "pos": "名詞",
+          "gloss": "時間",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        }
+      ]
+    },
+    {
+      "start": 189.67,
+      "end": 192.75,
+      "text": "取れるのがありがたいかな。",
+      "zhTW": "比較充裕，覺得滿感謝的。",
+      "rubySegments": [
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "取得、空出",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れるのがありがたいかな。"
+        }
+      ]
+    },
+    {
+      "start": 192.75,
+      "end": 194.75,
+      "text": "何本か見送ったりとかしたこともある",
+      "zhTW": "以前也曾遇過被迫目送好幾班車開走的經驗，",
+      "rubySegments": [
+        {
+          "surface": "何本",
+          "reading": "なんぼん",
+          "pos": "名詞",
+          "gloss": "好幾班",
+          "aiHighlight": false
+        },
+        {
+          "surface": "か"
+        },
+        {
+          "surface": "見送",
+          "reading": "みおく",
+          "pos": "動詞",
+          "gloss": "目送、錯過",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ったりとかしたこともある"
+        }
+      ]
+    },
+    {
+      "start": 194.75,
+      "end": 197.27,
+      "text": "んで、なんで今日ちょっと乗れるかな",
+      "zhTW": "所以今天想說應該搭得上吧，",
+      "rubySegments": [
+        {
+          "surface": "んで、なんで"
+        },
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ちょっと"
+        },
+        {
+          "surface": "乗",
+          "reading": "の",
+          "pos": "動詞",
+          "gloss": "搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れるかな"
+        }
+      ]
+    },
+    {
+      "start": 197.27,
+      "end": 198.79,
+      "text": "っていうのは、はい。",
+      "zhTW": "是的。",
+      "rubySegments": [
+        {
+          "surface": "っていうのは、はい。"
+        }
+      ]
+    },
+    {
+      "start": 198.79,
+      "end": 202.03,
+      "text": "期待してますけど。",
+      "zhTW": "我很期待呢。",
+      "rubySegments": [
+        {
+          "surface": "期待",
+          "reading": "きたい",
+          "pos": "名詞・サ変",
+          "gloss": "期待",
+          "aiHighlight": true
+        },
+        {
+          "surface": "してますけど。"
+        }
+      ]
+    },
+    {
+      "start": 202.03,
+      "end": 205.67,
+      "text": "新千歳空港でも。",
+      "zhTW": "在新千歲機場那邊也是。",
+      "rubySegments": [
+        {
+          "surface": "新千歳空港",
+          "reading": "しんちとせくうこう",
+          "pos": "名詞",
+          "gloss": "新千歲機場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "でも。"
+        }
+      ]
+    },
+    {
+      "start": 205.67,
+      "end": 208.63,
+      "text": "すごく、あの、いいと思います。直接",
+      "zhTW": "我覺得非常棒，因為可以直達。",
+      "rubySegments": [
+        {
+          "surface": "すごく、あの、いいと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "覺得",
+          "aiHighlight": false
+        },
+        {
+          "surface": "います。"
+        },
+        {
+          "surface": "直接",
+          "reading": "ちょくせつ",
+          "pos": "副詞",
+          "gloss": "直接",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 208.63,
+      "end": 210.26,
+      "text": "来れるんで、はい。",
+      "zhTW": "是的。",
+      "rubySegments": [
+        {
+          "surface": "来",
+          "reading": "こ",
+          "pos": "動詞",
+          "gloss": "來",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れるんで、はい。"
+        }
+      ]
+    },
+    {
+      "start": 210.89,
+      "end": 213.99,
+      "text": "そう、また使いたいと思います。",
+      "zhTW": "對，下次還想再搭。",
+      "rubySegments": [
+        {
+          "surface": "そう、また"
+        },
+        {
+          "surface": "使",
+          "reading": "つか",
+          "pos": "動詞",
+          "gloss": "使用、搭乘",
+          "aiHighlight": false
+        },
+        {
+          "surface": "いたいと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "想",
+          "aiHighlight": false
+        },
+        {
+          "surface": "います。"
+        }
+      ]
+    },
+    {
+      "start": 213.99,
+      "end": 216.55,
+      "text": "空港連絡バスを運行している2社",
+      "zhTW": "營運機場接駁巴士的 2 家公司",
+      "rubySegments": [
+        {
+          "surface": "空港連絡バス",
+          "reading": "くうこうれんらくばす",
+          "pos": "名詞",
+          "gloss": "機場接駁巴士",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "運行",
+          "reading": "うんこう",
+          "pos": "名詞・サ変",
+          "gloss": "運行",
+          "aiHighlight": true
+        },
+        {
+          "surface": "している2"
+        },
+        {
+          "surface": "社",
+          "reading": "しゃ",
+          "pos": "名詞",
+          "gloss": "家公司",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 216.55,
+      "end": 220.43,
+      "text": "は市民と観光客のそれぞれを想定した路線",
+      "zhTW": "表示，希望藉由區分市民與觀光客各自的路線，",
+      "rubySegments": [
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "市民",
+          "reading": "しみん",
+          "pos": "名詞",
+          "gloss": "市民",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "観光客",
+          "reading": "かんこうきゃく",
+          "pos": "名詞",
+          "gloss": "觀光客",
+          "aiHighlight": true
+        },
+        {
+          "surface": "のそれぞれを"
+        },
+        {
+          "surface": "想定",
+          "reading": "そうてい",
+          "pos": "名詞・サ変",
+          "gloss": "假定、預設",
+          "aiHighlight": true
+        },
+        {
+          "surface": "した"
+        },
+        {
+          "surface": "路線",
+          "reading": "ろせん",
+          "pos": "名詞",
+          "gloss": "路線",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 220.43,
+      "end": 223.71,
+      "text": "に分ける対策で冬の混雑緩和や",
+      "zhTW": "來達成冬季擁擠緩解，以及",
+      "rubySegments": [
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "分",
+          "reading": "わ",
+          "pos": "動詞",
+          "gloss": "區分",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ける"
+        },
+        {
+          "surface": "対策",
+          "reading": "たいさく",
+          "pos": "名詞",
+          "gloss": "對策",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "冬",
+          "reading": "ふゆ",
+          "pos": "名詞",
+          "gloss": "冬季",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "混雑緩和",
+          "reading": "こんざつかんわ",
+          "pos": "名詞",
+          "gloss": "擁擠緩解",
+          "aiHighlight": true
+        },
+        {
+          "surface": "や"
+        }
+      ]
+    },
+    {
+      "start": 223.71,
+      "end": 226.63,
+      "text": "空港アクセス輸送の強化に繋げたいとして",
+      "zhTW": "強化機場聯外交通運輸的效果。",
+      "rubySegments": [
+        {
+          "surface": "空港",
+          "reading": "くうこう",
+          "pos": "名詞",
+          "gloss": "機場",
+          "aiHighlight": false
+        },
+        {
+          "surface": "アクセス"
+        },
+        {
+          "surface": "輸送",
+          "reading": "ゆそう",
+          "pos": "名詞",
+          "gloss": "運輸",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "強化",
+          "reading": "きょうか",
+          "pos": "名詞・サ変",
+          "gloss": "強化",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "繋",
+          "reading": "つな",
+          "pos": "動詞",
+          "gloss": "連結、促成",
+          "aiHighlight": true
+        },
+        {
+          "surface": "げたいとして"
+        }
+      ]
+    },
+    {
+      "start": 226.63,
+      "end": 228.71,
+      "text": "います。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "います。"
+        }
+      ]
+    }
+  ]
+}
