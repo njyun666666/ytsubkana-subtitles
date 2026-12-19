@@ -1,0 +1,660 @@
+{
+  "videoId": "MF_lIdbXEMc",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.5,
+      "end": 2.62,
+      "text": "憎しみを焚べ",
+      "zhTW": "添上憎恨的薪火",
+      "rubySegments": [
+        {
+          "surface": "憎",
+          "reading": "にく",
+          "pos": "名詞",
+          "gloss": "憎恨、怨恨",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しみを"
+        },
+        {
+          "surface": "焚",
+          "reading": "く",
+          "pos": "動詞",
+          "gloss": "添柴、點燃",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べ"
+        }
+      ]
+    },
+    {
+      "start": 4.72,
+      "end": 5.63,
+      "text": "決意の炎を",
+      "zhTW": "將決心之火",
+      "rubySegments": [
+        {
+          "surface": "決意",
+          "reading": "けつい",
+          "pos": "名詞",
+          "gloss": "決心、決意",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "炎",
+          "reading": "ほのお",
+          "pos": "名詞",
+          "gloss": "火焰",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        }
+      ]
+    },
+    {
+      "start": 5.63,
+      "end": 7.14,
+      "text": "お前らのようなクズが",
+      "zhTW": "像你們這種人渣",
+      "rubySegments": [
+        {
+          "surface": "お"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "pos": "代名詞",
+          "gloss": "你（粗魯語氣）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "らのようなクズが"
+        }
+      ]
+    },
+    {
+      "start": 7.14,
+      "end": 8.27,
+      "text": "刀を握るのを",
+      "zhTW": "握著刀這件事",
+      "rubySegments": [
+        {
+          "surface": "刀",
+          "reading": "かたな",
+          "pos": "名詞",
+          "gloss": "刀、日本刀",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "握",
+          "reading": "にぎ",
+          "pos": "動詞",
+          "gloss": "握住、掌握",
+          "aiHighlight": true
+        },
+        {
+          "surface": "るのを"
+        }
+      ]
+    },
+    {
+      "start": 8.61,
+      "end": 10.58,
+      "text": "心に宿す",
+      "zhTW": "寄宿於心",
+      "rubySegments": [
+        {
+          "surface": "心",
+          "reading": "こころ",
+          "pos": "名詞",
+          "gloss": "內心、心靈",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "宿",
+          "reading": "やど",
+          "pos": "動詞",
+          "gloss": "寄宿、懷抱",
+          "aiHighlight": true
+        },
+        {
+          "surface": "す"
+        }
+      ]
+    },
+    {
+      "start": 11.54,
+      "end": 12.65,
+      "text": "見過ごすわけにはいかない",
+      "zhTW": "絕對不能視而不見",
+      "rubySegments": [
+        {
+          "surface": "見過",
+          "reading": "みす",
+          "pos": "動詞",
+          "gloss": "放過、視而不見",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ごすわけにはいかない"
+        }
+      ]
+    },
+    {
+      "start": 15.44,
+      "end": 17.74,
+      "text": "特別な力を宿した妖刀",
+      "zhTW": "寄宿著特別力量的妖刀",
+      "rubySegments": [
+        {
+          "surface": "特別",
+          "reading": "とくべつ",
+          "pos": "形容動詞",
+          "gloss": "特別的",
+          "aiHighlight": false
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "力",
+          "reading": "ちから",
+          "pos": "名詞",
+          "gloss": "力量",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "宿",
+          "reading": "やど",
+          "pos": "動詞",
+          "gloss": "寄宿、蘊含",
+          "aiHighlight": true
+        },
+        {
+          "surface": "した"
+        },
+        {
+          "surface": "妖刀",
+          "reading": "ようとう",
+          "pos": "名詞",
+          "gloss": "妖刀",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 18.62,
+      "end": 20.84,
+      "text": "この国は再び大きくうねりだすだろう",
+      "zhTW": "這個國家將再次掀起巨大的動盪吧",
+      "rubySegments": [
+        {
+          "surface": "この"
+        },
+        {
+          "surface": "国",
+          "reading": "くに",
+          "pos": "名詞",
+          "gloss": "國家",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "再",
+          "reading": "ふたた",
+          "pos": "副詞",
+          "gloss": "再次",
+          "aiHighlight": true
+        },
+        {
+          "surface": "び"
+        },
+        {
+          "surface": "大",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "巨大地",
+          "aiHighlight": false
+        },
+        {
+          "surface": "きくうねりだすだろう"
+        }
+      ]
+    },
+    {
+      "start": 21.52,
+      "end": 23.86,
+      "text": "より強力な“自衛の手段”",
+      "zhTW": "更加強大的「自衛手段」",
+      "rubySegments": [
+        {
+          "surface": "より"
+        },
+        {
+          "surface": "強力",
+          "reading": "きょうりょく",
+          "pos": "形容動詞",
+          "gloss": "強力的",
+          "aiHighlight": true
+        },
+        {
+          "surface": "な“"
+        },
+        {
+          "surface": "自衛",
+          "reading": "じえい",
+          "pos": "名詞",
+          "gloss": "自衛",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "手段",
+          "reading": "しゅだん",
+          "pos": "名詞",
+          "gloss": "手段、方法",
+          "aiHighlight": true
+        },
+        {
+          "surface": "”"
+        }
+      ]
+    },
+    {
+      "start": 24.6,
+      "end": 26.13,
+      "text": "こんちは！ 助けて下さい！",
+      "zhTW": "你好！請救救我！",
+      "rubySegments": [
+        {
+          "surface": "こんちは！ "
+        },
+        {
+          "surface": "助",
+          "reading": "たす",
+          "pos": "動詞",
+          "gloss": "幫助、拯救",
+          "aiHighlight": false
+        },
+        {
+          "surface": "けて"
+        },
+        {
+          "surface": "下",
+          "reading": "くだ",
+          "pos": "動詞",
+          "gloss": "請（敬語補助動詞）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さい！"
+        }
+      ]
+    },
+    {
+      "start": 28.56,
+      "end": 31.0,
+      "text": "何にも分かってないよ。お前は",
+      "zhTW": "你什麼都不懂啊",
+      "rubySegments": [
+        {
+          "surface": "何",
+          "reading": "なん",
+          "pos": "代名詞",
+          "gloss": "什麼",
+          "aiHighlight": false
+        },
+        {
+          "surface": "にも"
+        },
+        {
+          "surface": "分",
+          "reading": "わ",
+          "pos": "動詞",
+          "gloss": "明白、理解",
+          "aiHighlight": false
+        },
+        {
+          "surface": "かってないよ。お"
+        },
+        {
+          "surface": "前",
+          "reading": "まえ",
+          "pos": "代名詞",
+          "gloss": "你",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        }
+      ]
+    },
+    {
+      "start": 31.83,
+      "end": 35.76,
+      "text": "妖刀は彼が生んだ･･･最高の殺戮兵器さ",
+      "zhTW": "妖刀是他所創造出的……最棒的殺戮兵器啊",
+      "rubySegments": [
+        {
+          "surface": "妖刀",
+          "reading": "ようとう",
+          "pos": "名詞",
+          "gloss": "妖刀",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "彼",
+          "reading": "かれ",
+          "pos": "代名詞",
+          "gloss": "他",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "生",
+          "reading": "う",
+          "pos": "動詞",
+          "gloss": "創造、孕育",
+          "aiHighlight": false
+        },
+        {
+          "surface": "んだ･･･"
+        },
+        {
+          "surface": "最高",
+          "reading": "さいこう",
+          "pos": "名詞",
+          "gloss": "最棒、最高等級",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "殺戮兵器",
+          "reading": "さつりくへいき",
+          "pos": "名詞",
+          "gloss": "殺戮兵器",
+          "aiHighlight": true
+        },
+        {
+          "surface": "さ"
+        }
+      ]
+    },
+    {
+      "start": 43.0,
+      "end": 48.94,
+      "text": "刀を握るべきなのは、悪を滅し、弱者を救う･･･信念のあるものだ。",
+      "zhTW": "應該握刀的人，是消滅邪惡、拯救弱者……懷抱信念之人。",
+      "rubySegments": [
+        {
+          "surface": "刀",
+          "reading": "かたな",
+          "pos": "名詞",
+          "gloss": "刀",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "握",
+          "reading": "にぎ",
+          "pos": "動詞",
+          "gloss": "握住",
+          "aiHighlight": true
+        },
+        {
+          "surface": "るべきなのは、"
+        },
+        {
+          "surface": "悪",
+          "reading": "あく",
+          "pos": "名詞",
+          "gloss": "邪惡",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "滅",
+          "reading": "めっ",
+          "pos": "動詞",
+          "gloss": "消滅、毀滅",
+          "aiHighlight": true
+        },
+        {
+          "surface": "し、"
+        },
+        {
+          "surface": "弱者",
+          "reading": "じゃくしゃ",
+          "pos": "名詞",
+          "gloss": "弱者",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "救",
+          "reading": "すく",
+          "pos": "動詞",
+          "gloss": "拯救",
+          "aiHighlight": true
+        },
+        {
+          "surface": "う･･･"
+        },
+        {
+          "surface": "信念",
+          "reading": "しんねん",
+          "pos": "名詞",
+          "gloss": "信念",
+          "aiHighlight": true
+        },
+        {
+          "surface": "のあるものだ。"
+        }
+      ]
+    },
+    {
+      "start": 51.0,
+      "end": 52.69,
+      "text": "俺がすべて断ち斬ってやる",
+      "zhTW": "就由我來將一切斬斷",
+      "rubySegments": [
+        {
+          "surface": "俺",
+          "reading": "おれ",
+          "pos": "代名詞",
+          "gloss": "我（男性粗獷自稱）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がすべて"
+        },
+        {
+          "surface": "断",
+          "reading": "た",
+          "pos": "動詞",
+          "gloss": "斷絕",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ち"
+        },
+        {
+          "surface": "斬",
+          "reading": "き",
+          "pos": "動詞",
+          "gloss": "斬殺、劈開",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ってやる"
+        }
+      ]
+    },
+    {
+      "start": 52.88,
+      "end": 55.81,
+      "text": "カグラバチ",
+      "zhTW": "神樂鉢",
+      "rubySegments": [
+        {
+          "surface": "カグラバチ"
+        }
+      ]
+    },
+    {
+      "start": 57.55,
+      "end": 60.06,
+      "text": "TVアニメ　 2027年4月3日から毎週土曜22:30テレ東系“ドアニ”枠ほかにて放送開始 ABEMAにて地上波同時配信 他配信プラットフォームでも配信開始",
+      "zhTW": "電視動畫 2027年4月3日起每週六22:30於東京電視台系列「DoAni」時段等處開播，ABEMA 地上波同步上架，其他串流平台亦同步開播",
+      "rubySegments": [
+        {
+          "surface": "TVアニメ　 2027"
+        },
+        {
+          "surface": "年",
+          "reading": "ねん",
+          "pos": "名詞",
+          "gloss": "年",
+          "aiHighlight": false
+        },
+        {
+          "surface": "4"
+        },
+        {
+          "surface": "月",
+          "reading": "がつ",
+          "pos": "名詞",
+          "gloss": "月",
+          "aiHighlight": false
+        },
+        {
+          "surface": "3"
+        },
+        {
+          "surface": "日",
+          "reading": "にち",
+          "pos": "名詞",
+          "gloss": "日",
+          "aiHighlight": false
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "毎週土曜",
+          "reading": "まいしゅうどよう",
+          "pos": "名詞",
+          "gloss": "每週六",
+          "aiHighlight": false
+        },
+        {
+          "surface": "22:30テレ"
+        },
+        {
+          "surface": "東系",
+          "reading": "とうけい",
+          "pos": "名詞",
+          "gloss": "東京電視台聯播網",
+          "aiHighlight": false
+        },
+        {
+          "surface": "“ドアニ”"
+        },
+        {
+          "surface": "枠",
+          "reading": "わく",
+          "pos": "名詞",
+          "gloss": "節目時段",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ほかにて"
+        },
+        {
+          "surface": "放送開始",
+          "reading": "ほうそうかいし",
+          "pos": "名詞",
+          "gloss": "開始播出",
+          "aiHighlight": true
+        },
+        {
+          "surface": " ABEMAにて"
+        },
+        {
+          "surface": "地上波",
+          "reading": "ちじょうは",
+          "pos": "名詞",
+          "gloss": "無線電視（地上波）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "同時配信",
+          "reading": "どうじはいしん",
+          "pos": "名詞",
+          "gloss": "同步串流上架",
+          "aiHighlight": true
+        },
+        {
+          "surface": " "
+        },
+        {
+          "surface": "他",
+          "reading": "た",
+          "pos": "名詞",
+          "gloss": "其他",
+          "aiHighlight": false
+        },
+        {
+          "surface": "配信",
+          "reading": "はいしん",
+          "pos": "名詞",
+          "gloss": "串流播放、上架",
+          "aiHighlight": true
+        },
+        {
+          "surface": "プラットフォームでも"
+        },
+        {
+          "surface": "配信開始",
+          "reading": "はいしんかいし",
+          "pos": "名詞",
+          "gloss": "開始上架播放",
+          "aiHighlight": false
+        }
+      ]
+    }
+  ]
+}
