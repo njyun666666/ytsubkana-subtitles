@@ -74,6 +74,9 @@ jobs:
         shell: bash
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL || 'gemini-helium' }}
+          GEMINI_TRANSCRIBE_MODEL: ${{ vars.GEMINI_TRANSCRIBE_MODEL || 'gemini-transcribe-1' }}
+          YOUTUBE_COOKIES_TXT: ${{ secrets.YOUTUBE_COOKIES_TXT }}
         run: |
           set -euo pipefail
           if [[ ! "${VIDEO_ID:-}" =~ ^[A-Za-z0-9_-]{11}$ ]]; then
@@ -88,7 +91,20 @@ jobs:
           WORK_DIR="$(mktemp -d)"
           trap 'rm -rf "$WORK_DIR"' EXIT
 
-          yt-dlp -f "bestaudio/best" --no-playlist --extract-audio --audio-format wav -o "$WORK_DIR/raw.%(ext)s" -- "https://www.youtube.com/watch?v=${VIDEO_ID}"
+          YT_DLP_ARGS=(
+            -f "bestaudio/best"
+            --no-playlist
+            --extract-audio
+            --audio-format wav
+            -o "$WORK_DIR/raw.%(ext)s"
+          )
+          if [[ -n "${YOUTUBE_COOKIES_TXT:-}" ]]; then
+            umask 077
+            printf '%s\n' "${YOUTUBE_COOKIES_TXT}" > "$WORK_DIR/cookies.txt"
+            YT_DLP_ARGS+=(--cookies "$WORK_DIR/cookies.txt")
+          fi
+
+          yt-dlp "${YT_DLP_ARGS[@]}" -- "https://www.youtube.com/watch?v=${VIDEO_ID}"
 
           RAW_FILE="$(find "$WORK_DIR" -maxdepth 1 -type f -name 'raw.*' | head -n 1)"
           if [[ -z "$RAW_FILE" || ! -f "$RAW_FILE" ]]; then

@@ -351,7 +351,7 @@ def test_merge_chunked_segments_handles_nested_and_identical_starts() -> None:
 
 def test_gemini_model_constants_are_current_generation() -> None:
     assert TRANSCRIBE_MODEL == "gemini-transcribe-1"
-    assert ANNOTATE_MODEL == "gemini-4-hydrogen"
+    assert ANNOTATE_MODEL == "gemini-helium"
 
     script_text = (SCRIPTS_DIR / "transcribe_and_annotate.py").read_text(encoding="utf-8")
     assert "google-generativeai" not in script_text
@@ -538,7 +538,7 @@ def test_run_pipeline_end_to_end_with_mocked_gemini(
     assert len(transcribe_calls) == 2
     assert all(c["model"] == "gemini-transcribe-1" for c in transcribe_calls)
     assert len(annotate_calls) == 2
-    assert all(c["model"] == "gemini-4-hydrogen" for c in annotate_calls)
+    assert all(c["model"] == "gemini-helium" for c in annotate_calls)
 
     written = json.loads(out_path.read_text(encoding="utf-8"))
     assert written["videoId"] == "-abc1234567"

@@ -32,8 +32,12 @@ from schema_validator import (  # noqa: E402
     validate_video_id,
 )
 
-TRANSCRIBE_MODEL = "gemini-transcribe-1"
-ANNOTATE_MODEL = "gemini-4-hydrogen"
+TRANSCRIBE_MODEL = (
+    os.environ.get("GEMINI_TRANSCRIBE_MODEL", "").strip() or "gemini-transcribe-1"
+)
+ANNOTATE_MODEL = (
+    os.environ.get("GEMINI_MODEL", "").strip() or "gemini-helium"
+)
 
 DEFAULT_CHUNK_DURATION_SEC = 600.0  # 10 minutes per chunk
 DEFAULT_ANNOTATION_BATCH_SIZE = 25
