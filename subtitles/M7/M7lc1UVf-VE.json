@@ -1,0 +1,142 @@
+{
+  "videoId": "M7lc1UVf-VE",
+  "version": 1,
+  "segments": [
+    {
+      "start": 0.8,
+      "end": 5.4,
+      "text": "次のニュースです。全国の公共交通機関で新しい実証実験が始まりました。",
+      "zhTW": "接下來是下一則新聞。全國各地的大眾運輸機構啟動了新的實證實驗。",
+      "rubySegments": [
+        { "surface": "次", "reading": "つぎ", "pos": "名詞", "gloss": "下一個", "aiHighlight": false },
+        { "surface": "のニュースです。" },
+        { "surface": "全国", "reading": "ぜんこく", "pos": "名詞", "gloss": "全國", "aiHighlight": false },
+        { "surface": "の" },
+        { "surface": "公共交通機関", "reading": "こうきょうこうつうきかん", "pos": "名詞", "gloss": "大眾運輸工具、公共交通機關", "aiHighlight": true },
+        { "surface": "で" },
+        { "surface": "新", "reading": "あたら", "pos": "形容詞", "gloss": "新的", "aiHighlight": false },
+        { "surface": "しい" },
+        { "surface": "実証実験", "reading": "じっしょうじっけん", "pos": "名詞", "gloss": "實證實驗、現地測試", "aiHighlight": true },
+        { "surface": "が" },
+        { "surface": "始", "reading": "はじ", "pos": "動詞", "gloss": "開始", "aiHighlight": false },
+        { "surface": "まりました。" }
+      ]
+    },
+    {
+      "start": 5.8,
+      "end": 11.2,
+      "text": "気象庁の発表によりますと、今週末にかけて気温が大きく下がる見込みです。",
+      "zhTW": "根據氣象廳的公布，預計本週末氣溫將大幅下降。",
+      "rubySegments": [
+        { "surface": "気象庁", "reading": "きしょうちょう", "pos": "名詞", "gloss": "氣象廳", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "発表", "reading": "はっぴょう", "pos": "名詞・サ変", "gloss": "發布、公布", "aiHighlight": false },
+        { "surface": "によりますと、" },
+        { "surface": "今週末", "reading": "こんしゅうまつ", "pos": "名詞", "gloss": "本週末", "aiHighlight": false },
+        { "surface": "にかけて" },
+        { "surface": "気温", "reading": "きおん", "pos": "名詞", "gloss": "氣溫", "aiHighlight": false },
+        { "surface": "が" },
+        { "surface": "大", "reading": "おお", "pos": "形容詞", "gloss": "大幅地（大きく）", "aiHighlight": false },
+        { "surface": "きく" },
+        { "surface": "下", "reading": "さ", "pos": "動詞", "gloss": "下降", "aiHighlight": false },
+        { "surface": "がる" },
+        { "surface": "見込", "reading": "みこ", "pos": "名詞", "gloss": "預計、可能性（見込み）", "aiHighlight": true },
+        { "surface": "みです。" }
+      ]
+    },
+    {
+      "start": 11.7,
+      "end": 17.5,
+      "text": "円安の長期化に伴い、輸入食品の価格上昇が家計に影響を与えています。",
+      "zhTW": "隨著日圓貶值長期化，進口食品價格上漲正對家庭收支造成影響。",
+      "rubySegments": [
+        { "surface": "円安", "reading": "えんやす", "pos": "名詞", "gloss": "日圓貶值", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "長期化", "reading": "ちょうきか", "pos": "名詞・サ変", "gloss": "長期化", "aiHighlight": true },
+        { "surface": "に" },
+        { "surface": "伴", "reading": "ともな", "pos": "動詞", "gloss": "伴隨（〜に伴い N2文法）", "aiHighlight": true },
+        { "surface": "い、" },
+        { "surface": "輸入食品", "reading": "ゆにゅうしょくひん", "pos": "名詞", "gloss": "進口食品", "aiHighlight": false },
+        { "surface": "の" },
+        { "surface": "価格上昇", "reading": "かかくじょうしょう", "pos": "名詞", "gloss": "價格上漲", "aiHighlight": true },
+        { "surface": "が" },
+        { "surface": "家計", "reading": "かけい", "pos": "名詞", "gloss": "家庭收支、家計", "aiHighlight": true },
+        { "surface": "に" },
+        { "surface": "影響", "reading": "えいきょう", "pos": "名詞・サ変", "gloss": "影響", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "与", "reading": "あた", "pos": "動詞", "gloss": "給予、造成", "aiHighlight": false },
+        { "surface": "えています。" }
+      ]
+    },
+    {
+      "start": 18.0,
+      "end": 23.8,
+      "text": "専門家は、再生可能エネルギーの導入をさらに加速させる必要があると指摘しました。",
+      "zhTW": "專家指出，有必要進一步加速再生能源的導入。",
+      "rubySegments": [
+        { "surface": "専門家", "reading": "せんもんか", "pos": "名詞", "gloss": "專家", "aiHighlight": false },
+        { "surface": "は、" },
+        { "surface": "再生可能", "reading": "さいせいかのう", "pos": "名詞", "gloss": "可再生（再生可能エネルギー）", "aiHighlight": true },
+        { "surface": "エネルギーの" },
+        { "surface": "導入", "reading": "どうにゅう", "pos": "名詞・サ変", "gloss": "導入、引進", "aiHighlight": true },
+        { "surface": "をさらに" },
+        { "surface": "加速", "reading": "かそく", "pos": "名詞・サ変", "gloss": "加速", "aiHighlight": true },
+        { "surface": "させる" },
+        { "surface": "必要", "reading": "ひつよう", "pos": "名詞・形容動詞", "gloss": "必要", "aiHighlight": false },
+        { "surface": "があると" },
+        { "surface": "指摘", "reading": "してき", "pos": "名詞・サ変", "gloss": "指出、指正", "aiHighlight": true },
+        { "surface": "しました。" }
+      ]
+    },
+    {
+      "start": 24.3,
+      "end": 30.1,
+      "text": "政府は来年度に向けて、地方自治体の取り組みを支援する方針を固めました。",
+      "zhTW": "政府針對明年度，已確立支援地方政府相關舉措的方針。",
+      "rubySegments": [
+        { "surface": "政府", "reading": "せいふ", "pos": "名詞", "gloss": "政府", "aiHighlight": false },
+        { "surface": "は" },
+        { "surface": "来年度", "reading": "らいねんど", "pos": "名詞", "gloss": "明年度、下一個會計年度", "aiHighlight": false },
+        { "surface": "に" },
+        { "surface": "向", "reading": "む", "pos": "動詞", "gloss": "朝向、針對（〜に向けて N3文法）", "aiHighlight": true },
+        { "surface": "けて、" },
+        { "surface": "地方自治体", "reading": "ちほうじちたい", "pos": "名詞", "gloss": "地方政府、地方自治團體", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "取", "reading": "と", "pos": "名詞", "gloss": "舉措、努力（取り組み）", "aiHighlight": true },
+        { "surface": "り" },
+        { "surface": "組", "reading": "く", "pos": "動詞", "gloss": "著手處理（取り組む）", "aiHighlight": false },
+        { "surface": "みを" },
+        { "surface": "支援", "reading": "しえん", "pos": "名詞・サ変", "gloss": "支援、協助", "aiHighlight": false },
+        { "surface": "する" },
+        { "surface": "方針", "reading": "ほうしん", "pos": "名詞", "gloss": "方針、政策方向", "aiHighlight": true },
+        { "surface": "を" },
+        { "surface": "固", "reading": "かた", "pos": "動詞", "gloss": "確立、敲定（方針を固める）", "aiHighlight": true },
+        { "surface": "めました。" }
+      ]
+    },
+    {
+      "start": 30.6,
+      "end": 36.2,
+      "text": "詳しい調査結果については、今後の動向を見守りながら引き続きお伝えします。",
+      "zhTW": "關於詳細的調查結果，我們將在關注今後動向的同時持續為您報導。",
+      "rubySegments": [
+        { "surface": "詳", "reading": "くわ", "pos": "形容詞", "gloss": "詳細的", "aiHighlight": false },
+        { "surface": "しい" },
+        { "surface": "調査結果", "reading": "ちょうさけっか", "pos": "名詞", "gloss": "調查結果", "aiHighlight": false },
+        { "surface": "については、" },
+        { "surface": "今後", "reading": "こんご", "pos": "名詞", "gloss": "今後、未來", "aiHighlight": false },
+        { "surface": "の" },
+        { "surface": "動向", "reading": "どうこう", "pos": "名詞", "gloss": "動向、趨勢", "aiHighlight": true },
+        { "surface": "を" },
+        { "surface": "見守", "reading": "みまも", "pos": "動詞", "gloss": "關注、守望", "aiHighlight": true },
+        { "surface": "りながら" },
+        { "surface": "引", "reading": "ひ", "pos": "副詞", "gloss": "持續、繼續（引き続き）", "aiHighlight": true },
+        { "surface": "き" },
+        { "surface": "続", "reading": "つづ", "pos": "動詞", "gloss": "繼續", "aiHighlight": false },
+        { "surface": "きお" },
+        { "surface": "伝", "reading": "つた", "pos": "動詞", "gloss": "轉達、報導", "aiHighlight": false },
+        { "surface": "えします。" }
+      ]
+    }
+  ]
+}

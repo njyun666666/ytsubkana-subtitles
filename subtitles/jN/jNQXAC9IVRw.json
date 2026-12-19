@@ -1,0 +1,97 @@
+{
+  "videoId": "jNQXAC9IVRw",
+  "version": 1,
+  "segments": [
+    {
+      "start": 0.4,
+      "end": 3.4,
+      "text": "毎日、健康を維持することが大切です。",
+      "zhTW": "每天維持健康是非常重要的。",
+      "rubySegments": [
+        { "surface": "毎日", "reading": "まいにち", "pos": "名詞・副詞", "gloss": "每天", "aiHighlight": false },
+        { "surface": "、" },
+        { "surface": "健康", "reading": "けんこう", "pos": "名詞", "gloss": "健康", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "維持", "reading": "いじ", "pos": "名詞・サ変", "gloss": "維持、保持", "aiHighlight": true },
+        { "surface": "することが" },
+        { "surface": "大切", "reading": "たいせつ", "pos": "形容動詞", "gloss": "重要", "aiHighlight": true },
+        { "surface": "です。" }
+      ]
+    },
+    {
+      "start": 3.6,
+      "end": 6.8,
+      "text": "朝起きたら、まずコップ一杯の水を飲みます。",
+      "zhTW": "早上起床後，先喝一杯水。",
+      "rubySegments": [
+        { "surface": "朝", "reading": "あさ", "pos": "名詞", "gloss": "早上", "aiHighlight": false },
+        { "surface": "起", "reading": "お", "pos": "動詞", "gloss": "起床", "aiHighlight": false },
+        { "surface": "きたら、まずコップ" },
+        { "surface": "一杯", "reading": "いっぱい", "pos": "名詞", "gloss": "一杯", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "水", "reading": "みず", "pos": "名詞", "gloss": "水", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "飲", "reading": "の", "pos": "動詞", "gloss": "喝", "aiHighlight": false },
+        { "surface": "みます。" }
+      ]
+    },
+    {
+      "start": 7.0,
+      "end": 10.5,
+      "text": "栄養バランスの良い食事と適度な運動を心がけています。",
+      "zhTW": "我平時留意均衡營養的飲食與適度運動。",
+      "rubySegments": [
+        { "surface": "栄養", "reading": "えいよう", "pos": "名詞", "gloss": "營養", "aiHighlight": true },
+        { "surface": "バランスの" },
+        { "surface": "良", "reading": "よ", "pos": "形容詞", "gloss": "好的、優良的", "aiHighlight": false },
+        { "surface": "い" },
+        { "surface": "食事", "reading": "しょくじ", "pos": "名詞", "gloss": "飲食、用餐", "aiHighlight": false },
+        { "surface": "と" },
+        { "surface": "適度", "reading": "てきど", "pos": "形容動詞", "gloss": "適度、適量", "aiHighlight": true },
+        { "surface": "な" },
+        { "surface": "運動", "reading": "うんどう", "pos": "名詞・サ変", "gloss": "運動", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "心", "reading": "こころ", "pos": "動詞", "gloss": "留意、掛念（心がける）", "aiHighlight": true },
+        { "surface": "がけています。" }
+      ]
+    },
+    {
+      "start": 10.8,
+      "end": 14.4,
+      "text": "夜更かしを避けて、十分な睡眠時間を確保しましょう。",
+      "zhTW": "避免熬夜，確保充足的睡眠時間吧。",
+      "rubySegments": [
+        { "surface": "夜更", "reading": "よふ", "pos": "名詞", "gloss": "熬夜（夜更かし）", "aiHighlight": true },
+        { "surface": "かしを" },
+        { "surface": "避", "reading": "さ", "pos": "動詞", "gloss": "避免、避開", "aiHighlight": true },
+        { "surface": "けて、" },
+        { "surface": "十分", "reading": "じゅうぶん", "pos": "形容動詞", "gloss": "充分、充足", "aiHighlight": false },
+        { "surface": "な" },
+        { "surface": "睡眠時間", "reading": "すいみんじかん", "pos": "名詞", "gloss": "睡眠時間", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "確保", "reading": "かくほ", "pos": "名詞・サ変", "gloss": "確保、保證", "aiHighlight": true },
+        { "surface": "しましょう。" }
+      ]
+    },
+    {
+      "start": 14.7,
+      "end": 18.4,
+      "text": "小さな習慣の積み重ねが、将来の元気につながります。",
+      "zhTW": "小小習慣的累積，會連結到未來的健康活力。",
+      "rubySegments": [
+        { "surface": "小", "reading": "ちい", "pos": "形容詞", "gloss": "小的", "aiHighlight": false },
+        { "surface": "さな" },
+        { "surface": "習慣", "reading": "しゅうかん", "pos": "名詞", "gloss": "習慣", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "積", "reading": "つ", "pos": "名詞", "gloss": "累積（積み重ね）", "aiHighlight": true },
+        { "surface": "み" },
+        { "surface": "重", "reading": "かさ", "pos": "動詞", "gloss": "重疊、累積", "aiHighlight": false },
+        { "surface": "ねが、" },
+        { "surface": "将来", "reading": "しょうらい", "pos": "名詞", "gloss": "將來、未來", "aiHighlight": false },
+        { "surface": "の" },
+        { "surface": "元気", "reading": "げんき", "pos": "名詞・形容動詞", "gloss": "元氣、健康活力", "aiHighlight": false },
+        { "surface": "につながります。" }
+      ]
+    }
+  ]
+}

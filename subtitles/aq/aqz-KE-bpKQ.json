@@ -1,0 +1,99 @@
+{
+  "videoId": "aqz-KE-bpKQ",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 5.0,
+      "text": "いらっしゃいませ。店内でお召し上がりになりますか。",
+      "zhTW": "歡迎光臨。請問您要在店內享用嗎？",
+      "rubySegments": [
+        { "surface": "いらっしゃいませ。" },
+        { "surface": "店内", "reading": "てんない", "pos": "名詞", "gloss": "店內、內用", "aiHighlight": false },
+        { "surface": "でお" },
+        { "surface": "召", "reading": "め", "pos": "動詞・敬語", "gloss": "吃、喝的尊他語（召し上がる）", "aiHighlight": true },
+        { "surface": "し" },
+        { "surface": "上", "reading": "あ", "pos": "動詞", "gloss": "食用（召し上がる）", "aiHighlight": false },
+        { "surface": "がりになりますか。" }
+      ]
+    },
+    {
+      "start": 5.4,
+      "end": 9.8,
+      "text": "はい、窓側の席を利用したいのですが、空いていますか。",
+      "zhTW": "是的，我想坐靠窗的座位，請問有空位嗎？",
+      "rubySegments": [
+        { "surface": "はい、" },
+        { "surface": "窓側", "reading": "まどがわ", "pos": "名詞", "gloss": "靠窗那一側", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "席", "reading": "せき", "pos": "名詞", "gloss": "座位", "aiHighlight": false },
+        { "surface": "を" },
+        { "surface": "利用", "reading": "りよう", "pos": "名詞・サ変", "gloss": "使用、利用", "aiHighlight": false },
+        { "surface": "したいのですが、" },
+        { "surface": "空", "reading": "あ", "pos": "動詞", "gloss": "空著、有空位", "aiHighlight": true },
+        { "surface": "いていますか。" }
+      ]
+    },
+    {
+      "start": 10.2,
+      "end": 14.9,
+      "text": "かしこまりました。ただいまご案内いたしますので、少々お待ちください。",
+      "zhTW": "好的，沒問題。馬上為您帶位，請稍候片刻。",
+      "rubySegments": [
+        { "surface": "かしこまりました。ただいまご" },
+        { "surface": "案内", "reading": "あんない", "pos": "名詞・サ変", "gloss": "引導、帶位", "aiHighlight": true },
+        { "surface": "いたしますので、" },
+        { "surface": "少々", "reading": "しょうしょう", "pos": "副詞", "gloss": "稍微、片刻", "aiHighlight": true },
+        { "surface": "お" },
+        { "surface": "待", "reading": "ま", "pos": "動詞", "gloss": "等待", "aiHighlight": false },
+        { "surface": "ちください。" }
+      ]
+    },
+    {
+      "start": 15.5,
+      "end": 20.1,
+      "text": "本日のおすすめは、自家焙煎の深煎りブレンドコーヒーでございます。",
+      "zhTW": "今天的推薦品項是自家烘焙的深焙綜合咖啡。",
+      "rubySegments": [
+        { "surface": "本日", "reading": "ほんじつ", "pos": "名詞", "gloss": "本日、今天（敬語常用）", "aiHighlight": false },
+        { "surface": "のおすすめは、" },
+        { "surface": "自家焙煎", "reading": "じかばいせん", "pos": "名詞", "gloss": "自家烘焙", "aiHighlight": true },
+        { "surface": "の" },
+        { "surface": "深煎", "reading": "ふかい", "pos": "名詞", "gloss": "深烘焙（深煎り）", "aiHighlight": true },
+        { "surface": "りブレンドコーヒーでございます。" }
+      ]
+    },
+    {
+      "start": 20.6,
+      "end": 25.4,
+      "text": "では、そちらをホットで一つと、季節限定のケーキをお願いします。",
+      "zhTW": "那麼，請給我一杯熱的招牌咖啡，再加一份季節限定蛋糕。",
+      "rubySegments": [
+        { "surface": "では、そちらをホットで" },
+        { "surface": "一", "reading": "ひと", "pos": "名詞", "gloss": "一個、一份", "aiHighlight": false },
+        { "surface": "つと、" },
+        { "surface": "季節限定", "reading": "きせつげんてい", "pos": "名詞", "gloss": "季節限定", "aiHighlight": true },
+        { "surface": "のケーキをお" },
+        { "surface": "願", "reading": "ねが", "pos": "動詞", "gloss": "拜託、點餐用語", "aiHighlight": false },
+        { "surface": "いします。" }
+      ]
+    },
+    {
+      "start": 26.0,
+      "end": 30.8,
+      "text": "お会計は千二百円でございます。交通系電子マネーもご利用いただけます。",
+      "zhTW": "結帳金額為一千兩百日圓。您也可以使用交通系電子票證付款。",
+      "rubySegments": [
+        { "surface": "お" },
+        { "surface": "会計", "reading": "かいけい", "pos": "名詞", "gloss": "結帳、帳單", "aiHighlight": true },
+        { "surface": "は" },
+        { "surface": "千二百円", "reading": "せんにひゃくえん", "pos": "名詞", "gloss": "一千兩百日圓", "aiHighlight": false },
+        { "surface": "でございます。" },
+        { "surface": "交通系電子", "reading": "こうつうけいでんし", "pos": "名詞", "gloss": "交通系電子（如 Suica / PASMO）", "aiHighlight": true },
+        { "surface": "マネーもご" },
+        { "surface": "利用", "reading": "りよう", "pos": "名詞・サ変", "gloss": "使用", "aiHighlight": false },
+        { "surface": "いただけます。" }
+      ]
+    }
+  ]
+}
