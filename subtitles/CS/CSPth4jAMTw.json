@@ -1,0 +1,2351 @@
+{
+  "videoId": "CSPth4jAMTw",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.8,
+      "end": 4.8,
+      "text": "先月、日本テレビが特別に取材を許されたのは若手検事への研修です。",
+      "zhTW": "上個月，日本電視台獲准特別採訪的是針對年輕檢察官的培訓課程。",
+      "rubySegments": [
+        {
+          "surface": "先月",
+          "reading": "せんげつ",
+          "pos": "名詞",
+          "gloss": "上個月",
+          "aiHighlight": false
+        },
+        {
+          "surface": "、"
+        },
+        {
+          "surface": "日本",
+          "reading": "にほん",
+          "pos": "名詞",
+          "gloss": "日本",
+          "aiHighlight": false
+        },
+        {
+          "surface": "テレビが"
+        },
+        {
+          "surface": "特別",
+          "reading": "とくべつ",
+          "pos": "形容動詞",
+          "gloss": "特別",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "取材",
+          "reading": "しゅざい",
+          "pos": "名詞・サ変",
+          "gloss": "採訪",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "許",
+          "reading": "ゆる",
+          "pos": "動詞",
+          "gloss": "允許",
+          "aiHighlight": false
+        },
+        {
+          "surface": "されたのは"
+        },
+        {
+          "surface": "若手検事",
+          "reading": "わかてけんじ",
+          "pos": "名詞",
+          "gloss": "年輕檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "への"
+        },
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞・サ変",
+          "gloss": "研習、培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "です。"
+        }
+      ]
+    },
+    {
+      "start": 7.76,
+      "end": 10.76,
+      "text": "優れた検察官というのはどういうものか、私が考えていることをお話ししたいと思います。",
+      "zhTW": "何謂優秀的檢察官，我想和各位分享我的看法。",
+      "rubySegments": [
+        {
+          "surface": "優",
+          "reading": "すぐ",
+          "pos": "動詞",
+          "gloss": "優秀",
+          "aiHighlight": true
+        },
+        {
+          "surface": "れた"
+        },
+        {
+          "surface": "検察官",
+          "reading": "けんさつかん",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "というのはどういうものか、"
+        },
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "pos": "代名詞",
+          "gloss": "我",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "考",
+          "reading": "かんが",
+          "pos": "動詞",
+          "gloss": "思考",
+          "aiHighlight": false
+        },
+        {
+          "surface": "えていることをお"
+        },
+        {
+          "surface": "話",
+          "reading": "はな",
+          "pos": "動詞",
+          "gloss": "談論",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ししたいと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "想",
+          "aiHighlight": false
+        },
+        {
+          "surface": "います。"
+        }
+      ]
+    },
+    {
+      "start": 18.28,
+      "end": 21.28,
+      "text": "講師を務めたのは上山浩弁護士。",
+      "zhTW": "擔任講師的是上山浩律師。",
+      "rubySegments": [
+        {
+          "surface": "講師",
+          "reading": "こうし",
+          "pos": "名詞",
+          "gloss": "講師",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "務",
+          "reading": "つと",
+          "pos": "動詞",
+          "gloss": "擔任",
+          "aiHighlight": true
+        },
+        {
+          "surface": "めたのは"
+        },
+        {
+          "surface": "上山浩",
+          "reading": "かみやまひろし",
+          "pos": "名詞",
+          "gloss": "上山浩（人名）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "弁護士",
+          "reading": "べんごし",
+          "pos": "名詞",
+          "gloss": "律師",
+          "aiHighlight": true
+        },
+        {
+          "surface": "。"
+        }
+      ]
+    },
+    {
+      "start": 24.36,
+      "end": 27.36,
+      "text": "これまで東電事件や足利事件などで検察と法廷で戦い無罪判決を勝ち取ってきました。",
+      "zhTW": "過去曾在東電事件與足利事件等案中與檢方於法庭對抗並贏得無罪判決。",
+      "rubySegments": [
+        {
+          "surface": "これまで"
+        },
+        {
+          "surface": "東電事件",
+          "reading": "とうでんじけん",
+          "pos": "名詞",
+          "gloss": "東電事件",
+          "aiHighlight": false
+        },
+        {
+          "surface": "や"
+        },
+        {
+          "surface": "足利事件",
+          "reading": "あしかがじけん",
+          "pos": "名詞",
+          "gloss": "足利事件",
+          "aiHighlight": false
+        },
+        {
+          "surface": "などで"
+        },
+        {
+          "surface": "検察",
+          "reading": "けんさつ",
+          "pos": "名詞",
+          "gloss": "檢方、檢察機關",
+          "aiHighlight": true
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "法廷",
+          "reading": "ほうてい",
+          "pos": "名詞",
+          "gloss": "法庭",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "戦",
+          "reading": "たたか",
+          "pos": "動詞",
+          "gloss": "對抗、戰鬥",
+          "aiHighlight": false
+        },
+        {
+          "surface": "い"
+        },
+        {
+          "surface": "無罪判決",
+          "reading": "むざいはんけつ",
+          "pos": "名詞",
+          "gloss": "無罪判決",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "勝",
+          "reading": "か",
+          "pos": "動詞",
+          "gloss": "贏得",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ち"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "取得",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ってきました。"
+        }
+      ]
+    },
+    {
+      "start": 35.68,
+      "end": 37.44,
+      "text": "研修で指摘したのは",
+      "zhTW": "他在培訓中指出的是：",
+      "rubySegments": [
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "指摘",
+          "reading": "してき",
+          "pos": "名詞・サ変",
+          "gloss": "指出",
+          "aiHighlight": true
+        },
+        {
+          "surface": "したのは"
+        }
+      ]
+    },
+    {
+      "start": 37.44,
+      "end": 40.44,
+      "text": "筋書き通りに供述させたくなるという人間の欲求があります。",
+      "zhTW": "「人類有一種想讓對方照著劇本供述的慾望。」",
+      "rubySegments": [
+        {
+          "surface": "筋書",
+          "reading": "すじが",
+          "pos": "名詞",
+          "gloss": "劇本、既定劇情",
+          "aiHighlight": true
+        },
+        {
+          "surface": "き"
+        },
+        {
+          "surface": "通",
+          "reading": "どお",
+          "pos": "接尾辞",
+          "gloss": "按照",
+          "aiHighlight": false
+        },
+        {
+          "surface": "りに"
+        },
+        {
+          "surface": "供述",
+          "reading": "きょうじゅつ",
+          "pos": "名詞・サ変",
+          "gloss": "供述、口供",
+          "aiHighlight": true
+        },
+        {
+          "surface": "させたくなるという"
+        },
+        {
+          "surface": "人間",
+          "reading": "にんげん",
+          "pos": "名詞",
+          "gloss": "人類",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "欲求",
+          "reading": "よっきゅう",
+          "pos": "名詞",
+          "gloss": "慾望",
+          "aiHighlight": true
+        },
+        {
+          "surface": "があります。"
+        }
+      ]
+    },
+    {
+      "start": 45.2,
+      "end": 48.2,
+      "text": "この欲求にとらわれるとどうなるかというと、そうすると人は",
+      "zhTW": "如果被這種慾望束縛，人會怎麼做呢？",
+      "rubySegments": [
+        {
+          "surface": "この"
+        },
+        {
+          "surface": "欲求",
+          "reading": "よっきゅう",
+          "pos": "名詞",
+          "gloss": "慾望",
+          "aiHighlight": true
+        },
+        {
+          "surface": "にとらわれるとどうなるかというと、そうすると"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "pos": "名詞",
+          "gloss": "人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        }
+      ]
+    },
+    {
+      "start": 49.96,
+      "end": 52.32,
+      "text": "2つの方法しか取りません。",
+      "zhTW": "只會採取兩種方法。",
+      "rubySegments": [
+        {
+          "surface": "2つの"
+        },
+        {
+          "surface": "方法",
+          "reading": "ほうほう",
+          "pos": "名詞",
+          "gloss": "方法",
+          "aiHighlight": false
+        },
+        {
+          "surface": "しか"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "採取",
+          "aiHighlight": false
+        },
+        {
+          "surface": "りません。"
+        }
+      ]
+    },
+    {
+      "start": 52.32,
+      "end": 54.96,
+      "text": "1つは強引に進む。もう",
+      "zhTW": "一種是強硬推進，另",
+      "rubySegments": [
+        {
+          "surface": "1つは"
+        },
+        {
+          "surface": "強引",
+          "reading": "ごういん",
+          "pos": "形容動詞",
+          "gloss": "強硬、霸道",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "進",
+          "reading": "すす",
+          "pos": "動詞",
+          "gloss": "推進、前進",
+          "aiHighlight": false
+        },
+        {
+          "surface": "む。もう"
+        }
+      ]
+    },
+    {
+      "start": 54.96,
+      "end": 58.08,
+      "text": "1つは誘導するんです。",
+      "zhTW": "一種則是誘導供述。",
+      "rubySegments": [
+        {
+          "surface": "1つは"
+        },
+        {
+          "surface": "誘導",
+          "reading": "ゆうどう",
+          "pos": "名詞・サ変",
+          "gloss": "誘導",
+          "aiHighlight": true
+        },
+        {
+          "surface": "するんです。"
+        }
+      ]
+    },
+    {
+      "start": 59.24,
+      "end": 62.24,
+      "text": "筋書き通りに進めようとする取り調べの問題です。",
+      "zhTW": "這就是企圖照劇本推進偵訊的問題所在。",
+      "rubySegments": [
+        {
+          "surface": "筋書",
+          "reading": "すじが",
+          "pos": "名詞",
+          "gloss": "劇本",
+          "aiHighlight": true
+        },
+        {
+          "surface": "き"
+        },
+        {
+          "surface": "通",
+          "reading": "どお",
+          "pos": "接尾辞",
+          "gloss": "按照",
+          "aiHighlight": false
+        },
+        {
+          "surface": "りに"
+        },
+        {
+          "surface": "進",
+          "reading": "すす",
+          "pos": "動詞",
+          "gloss": "推進",
+          "aiHighlight": false
+        },
+        {
+          "surface": "めようとする"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "偵訊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "調",
+          "reading": "しら",
+          "pos": "名詞",
+          "gloss": "偵訊、訊問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べの"
+        },
+        {
+          "surface": "問題",
+          "reading": "もんだい",
+          "pos": "名詞",
+          "gloss": "問題",
+          "aiHighlight": false
+        },
+        {
+          "surface": "です。"
+        }
+      ]
+    },
+    {
+      "start": 68.2,
+      "end": 71.2,
+      "text": "検察なめんなよ。人のせいにするな。",
+      "zhTW": "「別小看檢察官！不要推卸給別人！」",
+      "rubySegments": [
+        {
+          "surface": "検察",
+          "reading": "けんさつ",
+          "pos": "名詞",
+          "gloss": "檢察機關",
+          "aiHighlight": true
+        },
+        {
+          "surface": "なめんなよ。"
+        },
+        {
+          "surface": "人",
+          "reading": "ひと",
+          "pos": "名詞",
+          "gloss": "別人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "のせいにするな。"
+        }
+      ]
+    },
+    {
+      "start": 73.44,
+      "end": 74.67,
+      "text": "してません。",
+      "zhTW": "「我沒有做！」",
+      "rubySegments": [
+        {
+          "surface": "してません。"
+        }
+      ]
+    },
+    {
+      "start": 77.96,
+      "end": 79.25,
+      "text": "取り調べを巡っては、精神的な苦痛を与えたなどとして",
+      "zhTW": "圍繞著偵訊問題，因造成精神痛苦等原因，",
+      "rubySegments": [
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "偵訊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "調",
+          "reading": "しら",
+          "pos": "名詞",
+          "gloss": "訊問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べを"
+        },
+        {
+          "surface": "巡",
+          "reading": "めぐ",
+          "pos": "動詞",
+          "gloss": "圍繞",
+          "aiHighlight": true
+        },
+        {
+          "surface": "っては、"
+        },
+        {
+          "surface": "精神的",
+          "reading": "せいしんてき",
+          "pos": "形容動詞",
+          "gloss": "精神上的",
+          "aiHighlight": true
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "苦痛",
+          "reading": "くつう",
+          "pos": "名詞",
+          "gloss": "痛苦",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "与",
+          "reading": "あた",
+          "pos": "動詞",
+          "gloss": "給予",
+          "aiHighlight": false
+        },
+        {
+          "surface": "えたなどとして"
+        }
+      ]
+    },
+    {
+      "start": 82.72,
+      "end": 85.72,
+      "text": "2人の検事が刑事責任を問われる事態に。相次ぐ不祥事、検察は信頼回復に向けた取り組みを始めています。",
+      "zhTW": "發生了 2 名檢察官被追究刑事責任的事態。面對接連不斷的醜聞，檢方正著手重建信任。",
+      "rubySegments": [
+        {
+          "surface": "2"
+        },
+        {
+          "surface": "人",
+          "reading": "にん",
+          "pos": "名詞",
+          "gloss": "名（人）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "刑事責任",
+          "reading": "けいじせきにん",
+          "pos": "名詞",
+          "gloss": "刑事責任",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "問",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "追究、質問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "われる"
+        },
+        {
+          "surface": "事態",
+          "reading": "じたい",
+          "pos": "名詞",
+          "gloss": "事態、局面",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に。"
+        },
+        {
+          "surface": "相次",
+          "reading": "あいつ",
+          "pos": "動詞",
+          "gloss": "接連發生",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ぐ"
+        },
+        {
+          "surface": "不祥事",
+          "reading": "ふしょうじ",
+          "pos": "名詞",
+          "gloss": "醜聞、失職事件",
+          "aiHighlight": true
+        },
+        {
+          "surface": "、"
+        },
+        {
+          "surface": "検察",
+          "reading": "けんさつ",
+          "pos": "名詞",
+          "gloss": "檢方",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "信頼回復",
+          "reading": "しんらいかいふく",
+          "pos": "名詞",
+          "gloss": "信任恢復",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "向",
+          "reading": "む",
+          "pos": "動詞",
+          "gloss": "朝向",
+          "aiHighlight": false
+        },
+        {
+          "surface": "けた"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "舉措、努力",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "組",
+          "reading": "く",
+          "pos": "名詞",
+          "gloss": "取り組み：行動方案",
+          "aiHighlight": true
+        },
+        {
+          "surface": "みを"
+        },
+        {
+          "surface": "始",
+          "reading": "はじ",
+          "pos": "動詞",
+          "gloss": "開始",
+          "aiHighlight": false
+        },
+        {
+          "surface": "めています。"
+        }
+      ]
+    },
+    {
+      "start": 96.8,
+      "end": 97.44,
+      "text": "いいですかね。",
+      "zhTW": "可以開始了嗎？",
+      "rubySegments": [
+        {
+          "surface": "いいですかね。"
+        }
+      ]
+    },
+    {
+      "start": 97.44,
+      "end": 99.56,
+      "text": "この日行われたのは幹部によるヒアリング。",
+      "zhTW": "這天進行的是由高層主持的訪談。",
+      "rubySegments": [
+        {
+          "surface": "この"
+        },
+        {
+          "surface": "日",
+          "reading": "ひ",
+          "pos": "名詞",
+          "gloss": "一天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "行",
+          "reading": "おこな",
+          "pos": "動詞",
+          "gloss": "舉行",
+          "aiHighlight": false
+        },
+        {
+          "surface": "われたのは"
+        },
+        {
+          "surface": "幹部",
+          "reading": "かんぶ",
+          "pos": "名詞",
+          "gloss": "高層、幹部",
+          "aiHighlight": true
+        },
+        {
+          "surface": "によるヒアリング。"
+        }
+      ]
+    },
+    {
+      "start": 101.48,
+      "end": 104.48,
+      "text": "普段の業務や研修での若手の悩みを聞き取ります。",
+      "zhTW": "傾聽年輕檢察官在日常業務與培訓中的煩惱。",
+      "rubySegments": [
+        {
+          "surface": "普段",
+          "reading": "ふだん",
+          "pos": "名詞",
+          "gloss": "平常",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "業務",
+          "reading": "ぎょうむ",
+          "pos": "名詞",
+          "gloss": "業務",
+          "aiHighlight": true
+        },
+        {
+          "surface": "や"
+        },
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "での"
+        },
+        {
+          "surface": "若手",
+          "reading": "わかて",
+          "pos": "名詞",
+          "gloss": "年輕人、新進人員",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "悩",
+          "reading": "なや",
+          "pos": "名詞",
+          "gloss": "煩惱",
+          "aiHighlight": false
+        },
+        {
+          "surface": "みを"
+        },
+        {
+          "surface": "聞",
+          "reading": "き",
+          "pos": "動詞",
+          "gloss": "聽取",
+          "aiHighlight": false
+        },
+        {
+          "surface": "き"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "汲取",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ります。"
+        }
+      ]
+    },
+    {
+      "start": 107.36,
+      "end": 110.36,
+      "text": "文章とか口頭だと、どうしてもイメージが膨らまない部分が多くて",
+      "zhTW": "只靠文字或口頭說明，難免有很多難以想像具體畫面的地方，",
+      "rubySegments": [
+        {
+          "surface": "文章",
+          "reading": "ぶんしょう",
+          "pos": "名詞",
+          "gloss": "文章、文字",
+          "aiHighlight": false
+        },
+        {
+          "surface": "とか"
+        },
+        {
+          "surface": "口頭",
+          "reading": "こうとう",
+          "pos": "名詞",
+          "gloss": "口頭",
+          "aiHighlight": true
+        },
+        {
+          "surface": "だと、どうしてもイメージが"
+        },
+        {
+          "surface": "膨",
+          "reading": "ふく",
+          "pos": "動詞",
+          "gloss": "擴大、具體化",
+          "aiHighlight": true
+        },
+        {
+          "surface": "らまない"
+        },
+        {
+          "surface": "部分",
+          "reading": "ぶぶん",
+          "pos": "名詞",
+          "gloss": "部分",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "多",
+          "reading": "おお",
+          "pos": "形容詞",
+          "gloss": "多",
+          "aiHighlight": false
+        },
+        {
+          "surface": "くて"
+        }
+      ]
+    },
+    {
+      "start": 112.8,
+      "end": 115.28,
+      "text": "この取り調べはどうなんだろうかとか、みんなで意見を出し合うっていうのが結構有意義なのかなと思っていて",
+      "zhTW": "大家一起討論「這樣的偵訊方式妥當嗎」，我覺得還滿有意義的。",
+      "rubySegments": [
+        {
+          "surface": "この"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "偵訊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "調",
+          "reading": "しら",
+          "pos": "名詞",
+          "gloss": "訊問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べはどうなんだろうかとか、みんなで"
+        },
+        {
+          "surface": "意見",
+          "reading": "いけん",
+          "pos": "名詞",
+          "gloss": "意見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "出",
+          "reading": "だ",
+          "pos": "動詞",
+          "gloss": "提出",
+          "aiHighlight": false
+        },
+        {
+          "surface": "し"
+        },
+        {
+          "surface": "合",
+          "reading": "あ",
+          "pos": "動詞",
+          "gloss": "互相",
+          "aiHighlight": false
+        },
+        {
+          "surface": "うっていうのが"
+        },
+        {
+          "surface": "結構",
+          "reading": "けっこう",
+          "pos": "副詞",
+          "gloss": "滿、相當",
+          "aiHighlight": false
+        },
+        {
+          "surface": "有意義",
+          "reading": "ゆういぎ",
+          "pos": "形容動詞",
+          "gloss": "有意義",
+          "aiHighlight": true
+        },
+        {
+          "surface": "なのかなと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "覺得",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っていて"
+        }
+      ]
+    },
+    {
+      "start": 121.48,
+      "end": 124.16,
+      "text": "次々と寄せられる率直な声。",
+      "zhTW": "陸續傳來的率直聲音。",
+      "rubySegments": [
+        {
+          "surface": "次々",
+          "reading": "つぎつぎ",
+          "pos": "副詞",
+          "gloss": "接連不斷",
+          "aiHighlight": true
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "寄",
+          "reading": "よ",
+          "pos": "動詞",
+          "gloss": "匯集、傳來",
+          "aiHighlight": true
+        },
+        {
+          "surface": "せられる"
+        },
+        {
+          "surface": "率直",
+          "reading": "そっちょく",
+          "pos": "形容動詞",
+          "gloss": "率直",
+          "aiHighlight": true
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "声",
+          "reading": "こえ",
+          "pos": "名詞",
+          "gloss": "聲音",
+          "aiHighlight": false
+        },
+        {
+          "surface": "。"
+        }
+      ]
+    },
+    {
+      "start": 125.16,
+      "end": 128.16,
+      "text": "教官らはこうした意見を反映させながら研修の内容を考えていきます。",
+      "zhTW": "教官們會反映這些意見，思考並改進培訓內容。",
+      "rubySegments": [
+        {
+          "surface": "教官",
+          "reading": "きょうかん",
+          "pos": "名詞",
+          "gloss": "教官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "らはこうした"
+        },
+        {
+          "surface": "意見",
+          "reading": "いけん",
+          "pos": "名詞",
+          "gloss": "意見",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "反映",
+          "reading": "はんえい",
+          "pos": "名詞・サ変",
+          "gloss": "反映",
+          "aiHighlight": true
+        },
+        {
+          "surface": "させながら"
+        },
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "内容",
+          "reading": "ないよう",
+          "pos": "名詞",
+          "gloss": "內容",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "考",
+          "reading": "かんが",
+          "pos": "動詞",
+          "gloss": "思考",
+          "aiHighlight": false
+        },
+        {
+          "surface": "えていきます。"
+        }
+      ]
+    },
+    {
+      "start": 133.84,
+      "end": 136.84,
+      "text": "今回の研修では発達心理学の専門家による講義も行われました。",
+      "zhTW": "這次培訓中也邀請了發展心理學專家進行講座。",
+      "rubySegments": [
+        {
+          "surface": "今回",
+          "reading": "こんかい",
+          "pos": "名詞",
+          "gloss": "這次",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "では"
+        },
+        {
+          "surface": "発達心理学",
+          "reading": "はったつしんりがく",
+          "pos": "名詞",
+          "gloss": "發展心理學",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "専門家",
+          "reading": "せんもんか",
+          "pos": "名詞",
+          "gloss": "專家",
+          "aiHighlight": true
+        },
+        {
+          "surface": "による"
+        },
+        {
+          "surface": "講義",
+          "reading": "こうぎ",
+          "pos": "名詞",
+          "gloss": "講座、授課",
+          "aiHighlight": true
+        },
+        {
+          "surface": "も"
+        },
+        {
+          "surface": "行",
+          "reading": "おこな",
+          "pos": "動詞",
+          "gloss": "舉行",
+          "aiHighlight": false
+        },
+        {
+          "surface": "われました。"
+        }
+      ]
+    },
+    {
+      "start": 142.08,
+      "end": 144.56,
+      "text": "誘導しない、不当な影響を与えないような",
+      "zhTW": "如何做到不誘導、不施加不當影響，",
+      "rubySegments": [
+        {
+          "surface": "誘導",
+          "reading": "ゆうどう",
+          "pos": "名詞・サ変",
+          "gloss": "誘導",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しない、"
+        },
+        {
+          "surface": "不当",
+          "reading": "ふとう",
+          "pos": "形容動詞",
+          "gloss": "不當",
+          "aiHighlight": true
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "影響",
+          "reading": "えいきょう",
+          "pos": "名詞",
+          "gloss": "影響",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "与",
+          "reading": "あた",
+          "pos": "動詞",
+          "gloss": "給予",
+          "aiHighlight": false
+        },
+        {
+          "surface": "えないような"
+        }
+      ]
+    },
+    {
+      "start": 144.56,
+      "end": 147.32,
+      "text": "正確な聴取。本人が自分の言葉で話して",
+      "zhTW": "進行正確的訊問，確認當事人是否用自己的話說出來，",
+      "rubySegments": [
+        {
+          "surface": "正確",
+          "reading": "せいかく",
+          "pos": "形容動詞",
+          "gloss": "正確",
+          "aiHighlight": false
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "聴取",
+          "reading": "ちょうしゅ",
+          "pos": "名詞・サ変",
+          "gloss": "聽取、訊問筆錄",
+          "aiHighlight": true
+        },
+        {
+          "surface": "。"
+        },
+        {
+          "surface": "本人",
+          "reading": "ほんにん",
+          "pos": "名詞",
+          "gloss": "本人、當事人",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "pos": "代名詞",
+          "gloss": "自己",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "言葉",
+          "reading": "ことば",
+          "pos": "名詞",
+          "gloss": "話語",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "話",
+          "reading": "はな",
+          "pos": "動詞",
+          "gloss": "說",
+          "aiHighlight": false
+        },
+        {
+          "surface": "して"
+        }
+      ]
+    },
+    {
+      "start": 147.32,
+      "end": 149.92,
+      "text": "いるかというところですので、ここが",
+      "zhTW": "這是最為關鍵的部分。",
+      "rubySegments": [
+        {
+          "surface": "いるかというところですので、ここが"
+        }
+      ]
+    },
+    {
+      "start": 149.92,
+      "end": 152.6,
+      "text": "最大限重要なところかなと考えて",
+      "zhTW": "我覺得這裡是最重要的關鍵。",
+      "rubySegments": [
+        {
+          "surface": "最大限",
+          "reading": "さいだいげん",
+          "pos": "名詞",
+          "gloss": "最大限度",
+          "aiHighlight": true
+        },
+        {
+          "surface": "重要",
+          "reading": "じゅうよう",
+          "pos": "形容動詞",
+          "gloss": "重要",
+          "aiHighlight": false
+        },
+        {
+          "surface": "なところかなと"
+        },
+        {
+          "surface": "考",
+          "reading": "かんが",
+          "pos": "動詞",
+          "gloss": "認為",
+          "aiHighlight": false
+        },
+        {
+          "surface": "えて"
+        }
+      ]
+    },
+    {
+      "start": 152.6,
+      "end": 155.28,
+      "text": "いるところです。",
+      "zhTW": "。",
+      "rubySegments": [
+        {
+          "surface": "いるところです。"
+        }
+      ]
+    },
+    {
+      "start": 155.28,
+      "end": 158.44,
+      "text": "被害者が子どもの場合の聞き取り方法につい",
+      "zhTW": "針對被害者是孩童時的問話方式，",
+      "rubySegments": [
+        {
+          "surface": "被害者",
+          "reading": "ひがいしゃ",
+          "pos": "名詞",
+          "gloss": "被害者",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "子",
+          "reading": "こ",
+          "pos": "名詞",
+          "gloss": "小孩",
+          "aiHighlight": false
+        },
+        {
+          "surface": "どもの"
+        },
+        {
+          "surface": "場合",
+          "reading": "ばあい",
+          "pos": "名詞",
+          "gloss": "情況",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "聞",
+          "reading": "き",
+          "pos": "動詞",
+          "gloss": "詢問",
+          "aiHighlight": false
+        },
+        {
+          "surface": "き"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "聽取、訪談",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "方法",
+          "reading": "ほうほう",
+          "pos": "名詞",
+          "gloss": "方法",
+          "aiHighlight": false
+        },
+        {
+          "surface": "につい"
+        }
+      ]
+    },
+    {
+      "start": 158.44,
+      "end": 163.88,
+      "text": "ても検事同士で実践しました。",
+      "zhTW": "也由檢察官彼此進行了實務演練。",
+      "rubySegments": [
+        {
+          "surface": "ても"
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "同士",
+          "reading": "どうし",
+          "pos": "名詞",
+          "gloss": "彼此之間",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "実践",
+          "reading": "じっせん",
+          "pos": "名詞・サ変",
+          "gloss": "實踐、演練",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しました。"
+        }
+      ]
+    },
+    {
+      "start": 165.16,
+      "end": 168.16,
+      "text": "長年検事と法廷で対峙してきた上山弁護士。",
+      "zhTW": "長年與檢察官在法庭上交鋒的上山律師。",
+      "rubySegments": [
+        {
+          "surface": "長年",
+          "reading": "ながねん",
+          "pos": "名詞",
+          "gloss": "長年",
+          "aiHighlight": false
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "法廷",
+          "reading": "ほうてい",
+          "pos": "名詞",
+          "gloss": "法庭",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "対峙",
+          "reading": "たいじ",
+          "pos": "名詞・サ変",
+          "gloss": "對峙、正面交鋒",
+          "aiHighlight": true
+        },
+        {
+          "surface": "してきた"
+        },
+        {
+          "surface": "上山",
+          "reading": "かみやま",
+          "pos": "名詞",
+          "gloss": "上山",
+          "aiHighlight": false
+        },
+        {
+          "surface": "弁護士",
+          "reading": "べんごし",
+          "pos": "名詞",
+          "gloss": "律師",
+          "aiHighlight": true
+        },
+        {
+          "surface": "。"
+        }
+      ]
+    },
+    {
+      "start": 169.84,
+      "end": 172.48,
+      "text": "若手検事たちへ期待することは",
+      "zhTW": "對年輕檢察官們有什麼期許呢？",
+      "rubySegments": [
+        {
+          "surface": "若手検事",
+          "reading": "わかてけんじ",
+          "pos": "名詞",
+          "gloss": "年輕檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "たちへ"
+        },
+        {
+          "surface": "期待",
+          "reading": "きたい",
+          "pos": "名詞・サ変",
+          "gloss": "期待",
+          "aiHighlight": false
+        },
+        {
+          "surface": "することは"
+        }
+      ]
+    },
+    {
+      "start": 172.48,
+      "end": 175.48,
+      "text": "皆さん方は自ら権力を持つという仕事を選んだ、そのことだけは自覚をしてほしいと思います。",
+      "zhTW": "各位親自選擇了一份擁有權力的工作，我希望你們務必對此有所自覺。",
+      "rubySegments": [
+        {
+          "surface": "皆",
+          "reading": "みな",
+          "pos": "代名詞",
+          "gloss": "各位",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さん"
+        },
+        {
+          "surface": "方",
+          "reading": "がた",
+          "pos": "接尾辞",
+          "gloss": "各位（敬稱）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "自",
+          "reading": "みずか",
+          "pos": "副詞",
+          "gloss": "親自",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ら"
+        },
+        {
+          "surface": "権力",
+          "reading": "けんりょく",
+          "pos": "名詞",
+          "gloss": "權力",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "持",
+          "reading": "も",
+          "pos": "動詞",
+          "gloss": "擁有",
+          "aiHighlight": false
+        },
+        {
+          "surface": "つという"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "pos": "名詞",
+          "gloss": "工作",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "選",
+          "reading": "えら",
+          "pos": "動詞",
+          "gloss": "選擇",
+          "aiHighlight": false
+        },
+        {
+          "surface": "んだ、そのことだけは"
+        },
+        {
+          "surface": "自覚",
+          "reading": "じかく",
+          "pos": "名詞・サ変",
+          "gloss": "自覺",
+          "aiHighlight": true
+        },
+        {
+          "surface": "をしてほしいと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "想",
+          "aiHighlight": false
+        },
+        {
+          "surface": "います。"
+        }
+      ]
+    },
+    {
+      "start": 183.28,
+      "end": 186.28,
+      "text": "せっかく自分がやろうとした仕事、それは検事であればその組織を変える、そういう気持ちも持っていってほしい。",
+      "zhTW": "好不容易選擇了自己想做的工作，身為檢察官，希望也帶著改變這個組織的想法走下去。",
+      "rubySegments": [
+        {
+          "surface": "せっかく"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "pos": "代名詞",
+          "gloss": "自己",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がやろうとした"
+        },
+        {
+          "surface": "仕事",
+          "reading": "しごと",
+          "pos": "名詞",
+          "gloss": "工作",
+          "aiHighlight": false
+        },
+        {
+          "surface": "、それは"
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "であればその"
+        },
+        {
+          "surface": "組織",
+          "reading": "そしき",
+          "pos": "名詞",
+          "gloss": "組織",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "変",
+          "reading": "か",
+          "pos": "動詞",
+          "gloss": "改變",
+          "aiHighlight": false
+        },
+        {
+          "surface": "える、そういう"
+        },
+        {
+          "surface": "気持",
+          "reading": "きも",
+          "pos": "名詞",
+          "gloss": "心情、想法",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ちも"
+        },
+        {
+          "surface": "持",
+          "reading": "も",
+          "pos": "動詞",
+          "gloss": "懷抱、保持",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っていってほしい。"
+        }
+      ]
+    },
+    {
+      "start": 196.76,
+      "end": 199.76,
+      "text": "研修を終え参加した検事は",
+      "zhTW": "完成培訓後，參與的檢察官表示：",
+      "rubySegments": [
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "終",
+          "reading": "お",
+          "pos": "動詞",
+          "gloss": "結束",
+          "aiHighlight": false
+        },
+        {
+          "surface": "え"
+        },
+        {
+          "surface": "参加",
+          "reading": "さんか",
+          "pos": "名詞・サ変",
+          "gloss": "參與",
+          "aiHighlight": false
+        },
+        {
+          "surface": "した"
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        }
+      ]
+    },
+    {
+      "start": 201.8,
+      "end": 204.8,
+      "text": "取り調べというものはまさに権力の行使かと思いますので、話を聞く相手の権利の侵害をすることがないように、自分の行動に問題がないのかをその都度しっかり確認すべきだと改めて実感しました。",
+      "zhTW": "我深刻體會到，偵訊正是權力的行使，為了避免侵害受訊者的權利，應該隨時確實檢視自己的行為是否有問題。",
+      "rubySegments": [
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "偵訊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "調",
+          "reading": "しら",
+          "pos": "名詞",
+          "gloss": "訊問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べというものはまさに"
+        },
+        {
+          "surface": "権力",
+          "reading": "けんりょく",
+          "pos": "名詞",
+          "gloss": "權力",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "行使",
+          "reading": "こうし",
+          "pos": "名詞・サ変",
+          "gloss": "行使",
+          "aiHighlight": true
+        },
+        {
+          "surface": "かと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "認為",
+          "aiHighlight": false
+        },
+        {
+          "surface": "いますので、"
+        },
+        {
+          "surface": "話",
+          "reading": "はなし",
+          "pos": "名詞",
+          "gloss": "話",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "聞",
+          "reading": "き",
+          "pos": "動詞",
+          "gloss": "聽",
+          "aiHighlight": false
+        },
+        {
+          "surface": "く"
+        },
+        {
+          "surface": "相手",
+          "reading": "あいて",
+          "pos": "名詞",
+          "gloss": "對方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "権利",
+          "reading": "けんり",
+          "pos": "名詞",
+          "gloss": "權利",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "侵害",
+          "reading": "しんがい",
+          "pos": "名詞・サ変",
+          "gloss": "侵害",
+          "aiHighlight": true
+        },
+        {
+          "surface": "をすることがないように、"
+        },
+        {
+          "surface": "自分",
+          "reading": "じぶん",
+          "pos": "代名詞",
+          "gloss": "自己",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "行動",
+          "reading": "こうどう",
+          "pos": "名詞",
+          "gloss": "行為",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "問題",
+          "reading": "もんだい",
+          "pos": "名詞",
+          "gloss": "問題",
+          "aiHighlight": false
+        },
+        {
+          "surface": "がないのかをその"
+        },
+        {
+          "surface": "都度",
+          "reading": "つど",
+          "pos": "名詞",
+          "gloss": "每次、隨時",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しっかり"
+        },
+        {
+          "surface": "確認",
+          "reading": "かくにん",
+          "pos": "名詞・サ変",
+          "gloss": "確認",
+          "aiHighlight": false
+        },
+        {
+          "surface": "すべきだと"
+        },
+        {
+          "surface": "改",
+          "reading": "あらた",
+          "pos": "副詞",
+          "gloss": "重新、再次",
+          "aiHighlight": true
+        },
+        {
+          "surface": "めて"
+        },
+        {
+          "surface": "実感",
+          "reading": "じっかん",
+          "pos": "名詞・サ変",
+          "gloss": "切身感受",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しました。"
+        }
+      ]
+    },
+    {
+      "start": 221.84,
+      "end": 224.84,
+      "text": "研修に関わる幹部は取り調べの問題を組織全体の課題として取り組む必要性を強調しました。",
+      "zhTW": "參與培訓的高層強調，必須將偵訊問題視為整個組織的課題來面對。",
+      "rubySegments": [
+        {
+          "surface": "研修",
+          "reading": "けんしゅう",
+          "pos": "名詞",
+          "gloss": "培訓",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "関",
+          "reading": "かか",
+          "pos": "動詞",
+          "gloss": "參與、涉及",
+          "aiHighlight": false
+        },
+        {
+          "surface": "わる"
+        },
+        {
+          "surface": "幹部",
+          "reading": "かんぶ",
+          "pos": "名詞",
+          "gloss": "幹部、高層",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "偵訊",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "調",
+          "reading": "しら",
+          "pos": "名詞",
+          "gloss": "訊問",
+          "aiHighlight": true
+        },
+        {
+          "surface": "べの"
+        },
+        {
+          "surface": "問題",
+          "reading": "もんだい",
+          "pos": "名詞",
+          "gloss": "問題",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "組織全体",
+          "reading": "そしきぜんたい",
+          "pos": "名詞",
+          "gloss": "整個組織",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "課題",
+          "reading": "かだい",
+          "pos": "名詞",
+          "gloss": "課題",
+          "aiHighlight": true
+        },
+        {
+          "surface": "として"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "名詞",
+          "gloss": "著手",
+          "aiHighlight": false
+        },
+        {
+          "surface": "り"
+        },
+        {
+          "surface": "組",
+          "reading": "く",
+          "pos": "動詞",
+          "gloss": "處理、致力",
+          "aiHighlight": true
+        },
+        {
+          "surface": "む"
+        },
+        {
+          "surface": "必要性",
+          "reading": "ひつようせい",
+          "pos": "名詞",
+          "gloss": "必要性",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "強調",
+          "reading": "きょうちょう",
+          "pos": "名詞・サ変",
+          "gloss": "強調",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しました。"
+        }
+      ]
+    },
+    {
+      "start": 225.64,
+      "end": 228.65,
+      "text": "私たちにおごりはなかったのか、あるいは真相解明したいという使命感が強すぎて独善に陥ってはいなかったか。適正な方法を絶対に守る、その上で真実に近づく努力を諦めない。そういった検事を育てていこうと思っています。",
+      "zhTW": "我們是否曾有傲慢之心？或是因為想查明真相的使命感過強而陷入獨善？務必嚴守正當程序，在此基礎上永不放棄接近真相的努力，我們希望培養出這樣的檢察官。",
+      "rubySegments": [
+        {
+          "surface": "私",
+          "reading": "わたし",
+          "pos": "代名詞",
+          "gloss": "我",
+          "aiHighlight": false
+        },
+        {
+          "surface": "たちにおごりはなかったのか、あるいは"
+        },
+        {
+          "surface": "真相解明",
+          "reading": "しんそうかいめい",
+          "pos": "名詞",
+          "gloss": "查明真相",
+          "aiHighlight": true
+        },
+        {
+          "surface": "したいという"
+        },
+        {
+          "surface": "使命感",
+          "reading": "しめいかん",
+          "pos": "名詞",
+          "gloss": "使命感",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "強",
+          "reading": "つよ",
+          "pos": "形容詞",
+          "gloss": "強",
+          "aiHighlight": false
+        },
+        {
+          "surface": "すぎて"
+        },
+        {
+          "surface": "独善",
+          "reading": "どくぜん",
+          "pos": "名詞",
+          "gloss": "獨善、自以為是",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "陥",
+          "reading": "おちい",
+          "pos": "動詞",
+          "gloss": "陷入",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ってはいなかったか。"
+        },
+        {
+          "surface": "適正",
+          "reading": "てきせい",
+          "pos": "形容動詞",
+          "gloss": "適當、正當",
+          "aiHighlight": true
+        },
+        {
+          "surface": "な"
+        },
+        {
+          "surface": "方法",
+          "reading": "ほうほう",
+          "pos": "名詞",
+          "gloss": "方法",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "絶対",
+          "reading": "ぜったい",
+          "pos": "副詞",
+          "gloss": "絕對",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "守",
+          "reading": "まも",
+          "pos": "動詞",
+          "gloss": "遵守",
+          "aiHighlight": false
+        },
+        {
+          "surface": "る、その"
+        },
+        {
+          "surface": "上",
+          "reading": "うえ",
+          "pos": "名詞",
+          "gloss": "基礎上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "真実",
+          "reading": "しんじつ",
+          "pos": "名詞",
+          "gloss": "真相、真實",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "近",
+          "reading": "ちか",
+          "pos": "動詞",
+          "gloss": "接近",
+          "aiHighlight": false
+        },
+        {
+          "surface": "づく"
+        },
+        {
+          "surface": "努力",
+          "reading": "どりょく",
+          "pos": "名詞・サ変",
+          "gloss": "努力",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "諦",
+          "reading": "あきら",
+          "pos": "動詞",
+          "gloss": "放棄",
+          "aiHighlight": true
+        },
+        {
+          "surface": "めない。そういった"
+        },
+        {
+          "surface": "検事",
+          "reading": "けんじ",
+          "pos": "名詞",
+          "gloss": "檢察官",
+          "aiHighlight": true
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "育",
+          "reading": "そだ",
+          "pos": "動詞",
+          "gloss": "培養",
+          "aiHighlight": false
+        },
+        {
+          "surface": "てていこうと"
+        },
+        {
+          "surface": "思",
+          "reading": "おも",
+          "pos": "動詞",
+          "gloss": "想",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っています。"
+        }
+      ]
+    }
+  ]
+}

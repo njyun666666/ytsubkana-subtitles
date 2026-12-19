@@ -1,0 +1,470 @@
+{
+  "videoId": "nl2YQ4Mb4Ik",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.24,
+      "end": 4.72,
+      "text": "警察によりますと、今日午前8時前、横浜",
+      "zhTW": "據警方表示，今天上午 8 點前，在橫濱",
+      "rubySegments": [
+        {
+          "surface": "警察",
+          "reading": "けいさつ",
+          "pos": "名詞",
+          "gloss": "警方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "によりますと、"
+        },
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "午前",
+          "reading": "ごぜん",
+          "pos": "名詞",
+          "gloss": "上午",
+          "aiHighlight": false
+        },
+        {
+          "surface": "8"
+        },
+        {
+          "surface": "時前",
+          "reading": "じまえ",
+          "pos": "名詞",
+          "gloss": "點前",
+          "aiHighlight": false
+        },
+        {
+          "surface": "、"
+        },
+        {
+          "surface": "横浜",
+          "reading": "よこはま",
+          "pos": "名詞",
+          "gloss": "橫濱",
+          "aiHighlight": false
+        }
+      ]
+    },
+    {
+      "start": 4.72,
+      "end": 8.8,
+      "text": "市中区の路上で会社員の落合里子さんが",
+      "zhTW": "市中區的路上，上班族落合里子女士",
+      "rubySegments": [
+        {
+          "surface": "市中区",
+          "reading": "しなかく",
+          "pos": "名詞",
+          "gloss": "市中區（橫濱市中區）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "路上",
+          "reading": "ろじょう",
+          "pos": "名詞",
+          "gloss": "路上",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "会社員",
+          "reading": "かいしゃいん",
+          "pos": "名詞",
+          "gloss": "上班族",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "落合里子",
+          "reading": "おちあいさとこ",
+          "pos": "名詞",
+          "gloss": "落合里子（人名）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さんが"
+        }
+      ]
+    },
+    {
+      "start": 8.8,
+      "end": 11.4,
+      "text": "乗用車にはねられ病院に搬送されましたが",
+      "zhTW": "遭小客車撞擊送醫，",
+      "rubySegments": [
+        {
+          "surface": "乗用車",
+          "reading": "じょうようしゃ",
+          "pos": "名詞",
+          "gloss": "小客車",
+          "aiHighlight": true
+        },
+        {
+          "surface": "にはねられ"
+        },
+        {
+          "surface": "病院",
+          "reading": "びょういん",
+          "pos": "名詞",
+          "gloss": "醫院",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "搬送",
+          "reading": "はんそう",
+          "pos": "名詞・サ変",
+          "gloss": "送醫、運送",
+          "aiHighlight": true
+        },
+        {
+          "surface": "されましたが"
+        }
+      ]
+    },
+    {
+      "start": 11.4,
+      "end": 15.16,
+      "text": "、その後死亡が確認されました。現場は",
+      "zhTW": "隨後確認死亡。現場是",
+      "rubySegments": [
+        {
+          "surface": "、その後"
+        },
+        {
+          "surface": "死亡",
+          "reading": "しぼう",
+          "pos": "名詞・サ変",
+          "gloss": "死亡",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "確認",
+          "reading": "かくにん",
+          "pos": "名詞・サ変",
+          "gloss": "確認",
+          "aiHighlight": false
+        },
+        {
+          "surface": "されました。"
+        },
+        {
+          "surface": "現場",
+          "reading": "げんば",
+          "pos": "名詞",
+          "gloss": "現場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        }
+      ]
+    },
+    {
+      "start": 15.16,
+      "end": 19.4,
+      "text": "一方通行の道路で落合さんは小学生の娘と",
+      "zhTW": "單行道，當時落合女士正與就讀小學的女兒",
+      "rubySegments": [
+        {
+          "surface": "一方通行",
+          "reading": "いっぽうつうこう",
+          "pos": "名詞",
+          "gloss": "單行道",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "道路",
+          "reading": "どうろ",
+          "pos": "名詞",
+          "gloss": "道路",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "落合",
+          "reading": "おちあい",
+          "pos": "名詞",
+          "gloss": "落合（姓氏）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さんは"
+        },
+        {
+          "surface": "小学生",
+          "reading": "しょうがくせい",
+          "pos": "名詞",
+          "gloss": "小學生",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "娘",
+          "reading": "むすめ",
+          "pos": "名詞",
+          "gloss": "女兒",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        }
+      ]
+    },
+    {
+      "start": 19.4,
+      "end": 22.64,
+      "text": "歩いていたところ逆走してきた乗用車に",
+      "zhTW": "步行，遭到逆向駛來的小客車",
+      "rubySegments": [
+        {
+          "surface": "歩",
+          "reading": "ある",
+          "pos": "動詞",
+          "gloss": "走路",
+          "aiHighlight": false
+        },
+        {
+          "surface": "いていたところ"
+        },
+        {
+          "surface": "逆走",
+          "reading": "ぎゃくそう",
+          "pos": "名詞・サ変",
+          "gloss": "逆向行駛",
+          "aiHighlight": true
+        },
+        {
+          "surface": "してきた"
+        },
+        {
+          "surface": "乗用車",
+          "reading": "じょうようしゃ",
+          "pos": "名詞",
+          "gloss": "小客車",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        }
+      ]
+    },
+    {
+      "start": 22.64,
+      "end": 24.8,
+      "text": "後ろからはねられたと見られるということ",
+      "zhTW": "從後方撞擊。",
+      "rubySegments": [
+        {
+          "surface": "後",
+          "reading": "うし",
+          "pos": "名詞",
+          "gloss": "後方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ろからはねられたと"
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "pos": "動詞",
+          "gloss": "推測、研判",
+          "aiHighlight": false
+        },
+        {
+          "surface": "られるということ"
+        }
+      ]
+    },
+    {
+      "start": 24.8,
+      "end": 27.52,
+      "text": "です。落合さんの娘にけがはありません",
+      "zhTW": "落合女士的女兒並未受傷。",
+      "rubySegments": [
+        {
+          "surface": "です。"
+        },
+        {
+          "surface": "落合",
+          "reading": "おちあい",
+          "pos": "名詞",
+          "gloss": "落合",
+          "aiHighlight": false
+        },
+        {
+          "surface": "さんの"
+        },
+        {
+          "surface": "娘",
+          "reading": "むすめ",
+          "pos": "名詞",
+          "gloss": "女兒",
+          "aiHighlight": false
+        },
+        {
+          "surface": "にけがはありません"
+        }
+      ]
+    },
+    {
+      "start": 27.52,
+      "end": 31.36,
+      "text": "でした。車は白っぽい色で現場からその",
+      "zhTW": "肇事車輛為淺白色，從現場直接",
+      "rubySegments": [
+        {
+          "surface": "でした。"
+        },
+        {
+          "surface": "車",
+          "reading": "くるま",
+          "pos": "名詞",
+          "gloss": "車輛",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "白",
+          "reading": "しろ",
+          "pos": "形容詞",
+          "gloss": "白色的",
+          "aiHighlight": false
+        },
+        {
+          "surface": "っぽい"
+        },
+        {
+          "surface": "色",
+          "reading": "いろ",
+          "pos": "名詞",
+          "gloss": "顏色",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "現場",
+          "reading": "げんば",
+          "pos": "名詞",
+          "gloss": "現場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "からその"
+        }
+      ]
+    },
+    {
+      "start": 31.36,
+      "end": 34.52,
+      "text": "まま逃走していて、警察は死亡ひき逃げ",
+      "zhTW": "逃逸，警方已朝死亡肇事逃逸",
+      "rubySegments": [
+        {
+          "surface": "まま"
+        },
+        {
+          "surface": "逃走",
+          "reading": "とうそう",
+          "pos": "名詞・サ変",
+          "gloss": "逃逸",
+          "aiHighlight": true
+        },
+        {
+          "surface": "していて、"
+        },
+        {
+          "surface": "警察",
+          "reading": "けいさつ",
+          "pos": "名詞",
+          "gloss": "警方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "死亡",
+          "reading": "しぼう",
+          "pos": "名詞",
+          "gloss": "死亡",
+          "aiHighlight": true
+        },
+        {
+          "surface": "ひき"
+        },
+        {
+          "surface": "逃",
+          "reading": "に",
+          "pos": "名詞",
+          "gloss": "逃逸（ひき逃げ：肇事逃逸）",
+          "aiHighlight": true
+        },
+        {
+          "surface": "げ"
+        }
+      ]
+    },
+    {
+      "start": 34.52,
+      "end": 39.36,
+      "text": "事件として捜査しています。",
+      "zhTW": "案件方向展開調查。",
+      "rubySegments": [
+        {
+          "surface": "事件",
+          "reading": "じけん",
+          "pos": "名詞",
+          "gloss": "案件",
+          "aiHighlight": false
+        },
+        {
+          "surface": "として"
+        },
+        {
+          "surface": "捜査",
+          "reading": "そうさ",
+          "pos": "名詞・サ変",
+          "gloss": "搜查、調查",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しています。"
+        }
+      ]
+    }
+  ]
+}

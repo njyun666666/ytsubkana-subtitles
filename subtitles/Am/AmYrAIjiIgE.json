@@ -1,0 +1,782 @@
+{
+  "videoId": "AmYrAIjiIgE",
+  "version": 1,
+  "segments": [
+    {
+      "start": 1.2,
+      "end": 4.96,
+      "text": "今朝、群馬県太田市の住宅で腹部に包丁が",
+      "zhTW": "今天早上在群馬縣太田市一處住宅內，發現一名腹部插著菜刀的",
+      "rubySegments": [
+        {
+          "surface": "今朝",
+          "reading": "けさ",
+          "pos": "名詞",
+          "gloss": "今天早上",
+          "aiHighlight": false
+        },
+        {
+          "surface": "、"
+        },
+        {
+          "surface": "群馬県",
+          "reading": "ぐんまけん",
+          "pos": "名詞",
+          "gloss": "群馬縣",
+          "aiHighlight": false
+        },
+        {
+          "surface": "太田市",
+          "reading": "おおたし",
+          "pos": "名詞",
+          "gloss": "太田市",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "住宅",
+          "reading": "じゅうたく",
+          "pos": "名詞",
+          "gloss": "住宅",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "腹部",
+          "reading": "ふくぶ",
+          "pos": "名詞",
+          "gloss": "腹部",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        },
+        {
+          "surface": "包丁",
+          "reading": "ほうちょう",
+          "pos": "名詞",
+          "gloss": "菜刀",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        }
+      ]
+    },
+    {
+      "start": 4.96,
+      "end": 7.92,
+      "text": "刺さった状態の女性が見つかり、その後",
+      "zhTW": "女性，隨後",
+      "rubySegments": [
+        {
+          "surface": "刺",
+          "reading": "さ",
+          "pos": "動詞",
+          "gloss": "刺入、插著",
+          "aiHighlight": true
+        },
+        {
+          "surface": "さった"
+        },
+        {
+          "surface": "状態",
+          "reading": "じょうたい",
+          "pos": "名詞",
+          "gloss": "狀態",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "女性",
+          "reading": "じょせい",
+          "pos": "名詞",
+          "gloss": "女性",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "pos": "動詞",
+          "gloss": "發現",
+          "aiHighlight": false
+        },
+        {
+          "surface": "つかり、その後"
+        }
+      ]
+    },
+    {
+      "start": 7.92,
+      "end": 11.96,
+      "text": "死亡が確認されました。警察は事件と自殺",
+      "zhTW": "確認死亡。警方正朝刑案與自殺",
+      "rubySegments": [
+        {
+          "surface": "死亡",
+          "reading": "しぼう",
+          "pos": "名詞・サ変",
+          "gloss": "死亡",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "確認",
+          "reading": "かくにん",
+          "pos": "名詞・サ変",
+          "gloss": "確認",
+          "aiHighlight": false
+        },
+        {
+          "surface": "されました。"
+        },
+        {
+          "surface": "警察",
+          "reading": "けいさつ",
+          "pos": "名詞",
+          "gloss": "警方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "事件",
+          "reading": "じけん",
+          "pos": "名詞",
+          "gloss": "案件、刑案",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "自殺",
+          "reading": "じさつ",
+          "pos": "名詞・サ変",
+          "gloss": "自殺",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 11.96,
+      "end": 15.68,
+      "text": "の両面で捜査しています。",
+      "zhTW": "兩個方向展開調查。",
+      "rubySegments": [
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "両面",
+          "reading": "りょうめん",
+          "pos": "名詞",
+          "gloss": "兩個方面",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "捜査",
+          "reading": "そうさ",
+          "pos": "名詞・サ変",
+          "gloss": "搜查、調查",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しています。"
+        }
+      ]
+    },
+    {
+      "start": 15.68,
+      "end": 18.96,
+      "text": "警察によりますと、今日午前8時半過ぎ、",
+      "zhTW": "據警方表示，今天上午 8 點半過後，",
+      "rubySegments": [
+        {
+          "surface": "警察",
+          "reading": "けいさつ",
+          "pos": "名詞",
+          "gloss": "警方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "によりますと、"
+        },
+        {
+          "surface": "今日",
+          "reading": "きょう",
+          "pos": "名詞",
+          "gloss": "今天",
+          "aiHighlight": false
+        },
+        {
+          "surface": "午前",
+          "reading": "ごぜん",
+          "pos": "名詞",
+          "gloss": "上午",
+          "aiHighlight": false
+        },
+        {
+          "surface": "8"
+        },
+        {
+          "surface": "時半過",
+          "reading": "じはんす",
+          "pos": "名詞",
+          "gloss": "點半過後",
+          "aiHighlight": false
+        },
+        {
+          "surface": "ぎ、"
+        }
+      ]
+    },
+    {
+      "start": 18.96,
+      "end": 22.36,
+      "text": "群馬県太田市の住宅で意識がない状態の",
+      "zhTW": "在群馬縣太田市一處住宅內，發現一名失去意識的",
+      "rubySegments": [
+        {
+          "surface": "群馬県",
+          "reading": "ぐんまけん",
+          "pos": "名詞",
+          "gloss": "群馬縣",
+          "aiHighlight": false
+        },
+        {
+          "surface": "太田市",
+          "reading": "おおたし",
+          "pos": "名詞",
+          "gloss": "太田市",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "住宅",
+          "reading": "じゅうたく",
+          "pos": "名詞",
+          "gloss": "住宅",
+          "aiHighlight": false
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "意識",
+          "reading": "いしき",
+          "pos": "名詞",
+          "gloss": "意識",
+          "aiHighlight": true
+        },
+        {
+          "surface": "がない"
+        },
+        {
+          "surface": "状態",
+          "reading": "じょうたい",
+          "pos": "名詞",
+          "gloss": "狀態",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        }
+      ]
+    },
+    {
+      "start": 22.36,
+      "end": 25.88,
+      "text": "78歳の女性が発見され、その後病院に",
+      "zhTW": "78 歲女性，隨後送往醫院",
+      "rubySegments": [
+        {
+          "surface": "78"
+        },
+        {
+          "surface": "歳",
+          "reading": "さい",
+          "pos": "名詞",
+          "gloss": "歲",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "女性",
+          "reading": "じょせい",
+          "pos": "名詞",
+          "gloss": "女性",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "発見",
+          "reading": "はっけん",
+          "pos": "名詞・サ変",
+          "gloss": "發現",
+          "aiHighlight": true
+        },
+        {
+          "surface": "され、その後"
+        },
+        {
+          "surface": "病院",
+          "reading": "びょういん",
+          "pos": "名詞",
+          "gloss": "醫院",
+          "aiHighlight": false
+        },
+        {
+          "surface": "に"
+        }
+      ]
+    },
+    {
+      "start": 25.88,
+      "end": 30.16,
+      "text": "搬送されましたが死亡が確認されました。",
+      "zhTW": "但仍宣告死亡。",
+      "rubySegments": [
+        {
+          "surface": "搬送",
+          "reading": "はんそう",
+          "pos": "名詞・サ変",
+          "gloss": "送醫、運送",
+          "aiHighlight": true
+        },
+        {
+          "surface": "されましたが"
+        },
+        {
+          "surface": "死亡",
+          "reading": "しぼう",
+          "pos": "名詞・サ変",
+          "gloss": "死亡",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "確認",
+          "reading": "かくにん",
+          "pos": "名詞・サ変",
+          "gloss": "確認",
+          "aiHighlight": false
+        },
+        {
+          "surface": "されました。"
+        }
+      ]
+    },
+    {
+      "start": 30.16,
+      "end": 33.48,
+      "text": "この女性と同居する50代の息子が別の",
+      "zhTW": "與這名女性同住的 50 多歲兒子，受到另一名",
+      "rubySegments": [
+        {
+          "surface": "この"
+        },
+        {
+          "surface": "女性",
+          "reading": "じょせい",
+          "pos": "名詞",
+          "gloss": "女性",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        },
+        {
+          "surface": "同居",
+          "reading": "どうきょ",
+          "pos": "名詞・サ変",
+          "gloss": "同住",
+          "aiHighlight": true
+        },
+        {
+          "surface": "する50"
+        },
+        {
+          "surface": "代",
+          "reading": "だい",
+          "pos": "名詞",
+          "gloss": "多歲（年齡段）",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "息子",
+          "reading": "むすこ",
+          "pos": "名詞",
+          "gloss": "兒子",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "別",
+          "reading": "べつ",
+          "pos": "名詞",
+          "gloss": "其他、另一位",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        }
+      ]
+    },
+    {
+      "start": 33.48,
+      "end": 36.4,
+      "text": "親族から連絡が取れないので見てきて",
+      "zhTW": "親屬請託「聯絡不上人，去看看情況」，",
+      "rubySegments": [
+        {
+          "surface": "親族",
+          "reading": "しんぞく",
+          "pos": "名詞",
+          "gloss": "親屬",
+          "aiHighlight": true
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "連絡",
+          "reading": "れんらく",
+          "pos": "名詞・サ変",
+          "gloss": "聯絡",
+          "aiHighlight": false
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "取",
+          "reading": "と",
+          "pos": "動詞",
+          "gloss": "取得",
+          "aiHighlight": false
+        },
+        {
+          "surface": "れないので"
+        },
+        {
+          "surface": "見",
+          "reading": "み",
+          "pos": "動詞",
+          "gloss": "看",
+          "aiHighlight": false
+        },
+        {
+          "surface": "てきて"
+        }
+      ]
+    },
+    {
+      "start": 36.4,
+      "end": 39.6,
+      "text": "欲しいと依頼され帰宅したところ腹部に",
+      "zhTW": "返家查看時發現女性腹部",
+      "rubySegments": [
+        {
+          "surface": "欲",
+          "reading": "ほ",
+          "pos": "形容詞",
+          "gloss": "想要",
+          "aiHighlight": false
+        },
+        {
+          "surface": "しいと"
+        },
+        {
+          "surface": "依頼",
+          "reading": "いらい",
+          "pos": "名詞・サ変",
+          "gloss": "委託、拜託",
+          "aiHighlight": true
+        },
+        {
+          "surface": "され"
+        },
+        {
+          "surface": "帰宅",
+          "reading": "きたく",
+          "pos": "名詞・サ変",
+          "gloss": "返家",
+          "aiHighlight": true
+        },
+        {
+          "surface": "したところ"
+        },
+        {
+          "surface": "腹部",
+          "reading": "ふくぶ",
+          "pos": "名詞",
+          "gloss": "腹部",
+          "aiHighlight": true
+        },
+        {
+          "surface": "に"
+        }
+      ]
+    },
+    {
+      "start": 39.6,
+      "end": 42.44,
+      "text": "包丁が刺さった状態の女性を発見したと",
+      "zhTW": "插著菜刀。",
+      "rubySegments": [
+        {
+          "surface": "包丁",
+          "reading": "ほうちょう",
+          "pos": "名詞",
+          "gloss": "菜刀",
+          "aiHighlight": true
+        },
+        {
+          "surface": "が"
+        },
+        {
+          "surface": "刺",
+          "reading": "さ",
+          "pos": "動詞",
+          "gloss": "刺入",
+          "aiHighlight": true
+        },
+        {
+          "surface": "さった"
+        },
+        {
+          "surface": "状態",
+          "reading": "じょうたい",
+          "pos": "名詞",
+          "gloss": "狀態",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "女性",
+          "reading": "じょせい",
+          "pos": "名詞",
+          "gloss": "女性",
+          "aiHighlight": false
+        },
+        {
+          "surface": "を"
+        },
+        {
+          "surface": "発見",
+          "reading": "はっけん",
+          "pos": "名詞・サ変",
+          "gloss": "發現",
+          "aiHighlight": true
+        },
+        {
+          "surface": "したと"
+        }
+      ]
+    },
+    {
+      "start": 42.44,
+      "end": 46.08,
+      "text": "いうことです。現場には荒らされた形跡",
+      "zhTW": "現場並未發現被翻動搜刮的痕跡。",
+      "rubySegments": [
+        {
+          "surface": "いうことです。"
+        },
+        {
+          "surface": "現場",
+          "reading": "げんば",
+          "pos": "名詞",
+          "gloss": "現場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "には"
+        },
+        {
+          "surface": "荒",
+          "reading": "あ",
+          "pos": "動詞",
+          "gloss": "翻亂、破壞",
+          "aiHighlight": true
+        },
+        {
+          "surface": "らされた"
+        },
+        {
+          "surface": "形跡",
+          "reading": "けいせき",
+          "pos": "名詞",
+          "gloss": "痕跡、跡象",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 46.08,
+      "end": 49.84,
+      "text": "などはないということです。警察は事件と",
+      "zhTW": "警方目前朝刑案與",
+      "rubySegments": [
+        {
+          "surface": "などはないということです。"
+        },
+        {
+          "surface": "警察",
+          "reading": "けいさつ",
+          "pos": "名詞",
+          "gloss": "警方",
+          "aiHighlight": false
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "事件",
+          "reading": "じけん",
+          "pos": "名詞",
+          "gloss": "刑案",
+          "aiHighlight": false
+        },
+        {
+          "surface": "と"
+        }
+      ]
+    },
+    {
+      "start": 49.84,
+      "end": 53.64,
+      "text": "自殺の両面で捜査しています。",
+      "zhTW": "自殺兩個方向進行調查。",
+      "rubySegments": [
+        {
+          "surface": "自殺",
+          "reading": "じさつ",
+          "pos": "名詞・サ変",
+          "gloss": "自殺",
+          "aiHighlight": true
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "両面",
+          "reading": "りょうめん",
+          "pos": "名詞",
+          "gloss": "兩方面",
+          "aiHighlight": true
+        },
+        {
+          "surface": "で"
+        },
+        {
+          "surface": "捜査",
+          "reading": "そうさ",
+          "pos": "名詞・サ変",
+          "gloss": "調查、搜查",
+          "aiHighlight": true
+        },
+        {
+          "surface": "しています。"
+        }
+      ]
+    },
+    {
+      "start": 53.64,
+      "end": 57.48,
+      "text": "現場は東武伊勢崎線の細谷駅から直線距離",
+      "zhTW": "現場位於距離東武伊勢崎線細谷站直線距離",
+      "rubySegments": [
+        {
+          "surface": "現場",
+          "reading": "げんば",
+          "pos": "名詞",
+          "gloss": "現場",
+          "aiHighlight": true
+        },
+        {
+          "surface": "は"
+        },
+        {
+          "surface": "東武伊勢崎線",
+          "reading": "とうぶいせさきせん",
+          "pos": "名詞",
+          "gloss": "東武伊勢崎線",
+          "aiHighlight": false
+        },
+        {
+          "surface": "の"
+        },
+        {
+          "surface": "細谷駅",
+          "reading": "ほそやえき",
+          "pos": "名詞",
+          "gloss": "細谷站",
+          "aiHighlight": false
+        },
+        {
+          "surface": "から"
+        },
+        {
+          "surface": "直線距離",
+          "reading": "ちょくせんきょり",
+          "pos": "名詞",
+          "gloss": "直線距離",
+          "aiHighlight": true
+        }
+      ]
+    },
+    {
+      "start": 57.48,
+      "end": 62.84,
+      "text": "でおよそ1kmにある住宅街です。",
+      "zhTW": "約 1 公里的住宅區。",
+      "rubySegments": [
+        {
+          "surface": "でおよそ1kmにある"
+        },
+        {
+          "surface": "住宅街",
+          "reading": "じゅうたくがい",
+          "pos": "名詞",
+          "gloss": "住宅區",
+          "aiHighlight": true
+        },
+        {
+          "surface": "です。"
+        }
+      ]
+    }
+  ]
+}
