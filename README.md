@@ -1,17 +1,19 @@
 # ytsubkana-subtitles
 
-Public static subtitle storage and Path B audio transcription CI repository for **YTSubKana**.
+Public static subtitle storage and push-triggered webhook callback repository for **YTSubKana**.
 
 ## Responsibility Boundary
 
-This repository stores validated Japanese-learning subtitle files (`version: 1` unified JSON schema) and executes heavy audio transcription jobs inside GitHub Actions when YouTube closed captions (Path A in `ytsubkana-app`) are unavailable.
+This repository stores validated Japanese-learning subtitle JSON files (`version: 1` unified schema) pushed by the private Antigravity Cloud VM Worker (`/home/antigravity/scripts/vm_queue.py`) and notifies `ytsubkana-app` via HMAC-SHA256 webhook when new subtitles land on `main`.
+
+> **Note**: Legacy Path B audio transcription (`.github/workflows/transcribe.yml` & `scripts/transcribe_and_annotate.py`) has been **removed**. Datacenter IPs cannot reliably download raw `googlevideo.com` audio without cookies, whereas the Cloud VM Worker downloads manual and auto-generated Japanese CC cleanly and produces annotated JSON with zero external Gemini API cost.
 
 - **Static Subtitle Storage**: `subtitles/<first2>/<videoId>.json`
-- **Path B Media CI**: `.github/workflows/transcribe.yml`
-  - Triggered by `repository_dispatch` (`event_type: "transcribe-video"`) from `ytsubkana-app` using a least-privilege Fine-grained PAT (`Contents: Read and write`), or manually via `workflow_dispatch`.
-  - Extracts 16kHz mono PCM audio using `yt-dlp` (with `--` option terminator) and `ffmpeg`.
-  - Transcribes Japanese speech with `gemini-transcribe-1` (`v1beta`, `verbatim` mode with word timestamps) and annotates Traditional Chinese (`zhTW`) + compacted furigana `rubySegments` using `gemini-4-hydrogen` via `google-genai >= 3.8.0`.
-  - Validates and compacts output via `scripts/schema_validator.py`, commits to `main`, and sends an HMAC-SHA256 signed status callback (`READY` or `FAILED`) via `scripts/notify_webhook.py`.
+- **Push Callback CI**: `.github/workflows/subtitle-callback.yml`
+  - Triggered automatically on `push` to `main` touching `subtitles/*/*.json` (or manually via `workflow_dispatch`).
+  - Validates `videoId` (`^[A-Za-z0-9_-]{11}$`), path prefix, and `version: 1` JSON Schema via `scripts/schema_validator.py`.
+  - Sends an HMAC-SHA256 signed `READY` webhook to `${YTSUBKANA_APP_BASE_URL}/api/webhooks/transcription` via `scripts/notify_webhook.py`.
+  - Minimal permission: `permissions: contents: read` with `persist-credentials: false`.
 
 ## Repository Layout
 
@@ -22,41 +24,28 @@ ytsubkana-subtitles/
 ├── requirements.txt
 ├── .github/
 │   └── workflows/
-│       └── transcribe.yml
+│       └── subtitle-callback.yml
 ├── scripts/
 │   ├── schema_validator.py
-│   ├── transcribe_and_annotate.py
 │   └── notify_webhook.py
 ├── subtitles/
-│   ├── jN/jNQXAC9IVRw.json
-│   ├── aq/aqz-KE-bpKQ.json
-│   └── M7/M7lc1UVf-VE.json
+│   └── <first2>/<videoId>.json
 └── tests/
     └── test_pipeline.py
 ```
 
-## Required GitHub Actions Secrets
+## Required GitHub Actions Configuration
 
-Configure only these two repository secrets (never store app database or OAuth secrets here):
+Configure only one repository secret and one repository variable (never store DB, OAuth, YouTube, or Gemini keys here):
 
-| Secret | Purpose |
-| :--- | :--- |
-| `GEMINI_API_KEY` | Calls `gemini-transcribe-1` and `gemini-4-hydrogen` via `google-genai`. |
-| `WEBHOOK_SECRET` | Signs `X-YTSubKana-Signature` (HMAC-SHA256) for callbacks to `ytsubkana-app`. |
+| Type | Name | Purpose |
+| :--- | :--- | :--- |
+| Secret | `WEBHOOK_SECRET` | Signs `X-YTSubKana-Signature` (HMAC-SHA256) for callbacks to `ytsubkana-app`. |
+| Variable | `YTSUBKANA_APP_BASE_URL` | Base HTTPS URL of the app (e.g., `https://ytsubkana-app.vercel.app`). |
 
-## Local Development & Testing
+## Testing
 
 ```bash
 python3 -m pip install -r requirements.txt
 pytest tests
-```
-
-### Manual Transcription Run (Local)
-
-```bash
-export GEMINI_API_KEY="your-key"
-python3 scripts/transcribe_and_annotate.py \
-  --video-id jNQXAC9IVRw \
-  --audio /path/to/audio_16k_mono.wav \
-  --repo-root .
 ```

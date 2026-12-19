@@ -35,14 +35,6 @@ from schema_validator import (  # noqa: E402
     validate_and_compact_document,
     validate_video_id,
 )
-from transcribe_and_annotate import (  # noqa: E402
-    ANNOTATE_MODEL,
-    TRANSCRIBE_MODEL,
-    extract_word_annotations,
-    group_words_into_segments,
-    parse_google_duration,
-    split_wav_into_chunks,
-)
 
 
 # ---------------------------------------------------------------------------
@@ -345,215 +337,7 @@ def test_merge_chunked_segments_handles_nested_and_identical_starts() -> None:
 
 
 # ---------------------------------------------------------------------------
-# 4. Transcription pipeline helpers & Gemini model policy tests
-# ---------------------------------------------------------------------------
-
-
-def test_gemini_model_constants_are_current_generation() -> None:
-    assert TRANSCRIBE_MODEL == "gemini-transcribe-1"
-    assert ANNOTATE_MODEL == "gemini-helium"
-
-    script_text = (SCRIPTS_DIR / "transcribe_and_annotate.py").read_text(encoding="utf-8")
-    assert "google-generativeai" not in script_text
-    assert "google.generativeai" not in script_text
-    assert not re.search(r"gemini-(1\.5|2\.0|2\.5)-", script_text)
-
-
-def test_parse_duration_and_word_grouping() -> None:
-    assert parse_google_duration("0.100s") == pytest.approx(0.1)
-    assert parse_google_duration("12.345s") == pytest.approx(12.345)
-    assert parse_google_duration("0s") == pytest.approx(0.0)
-    assert parse_google_duration(None) is None
-
-    fake_response = types.SimpleNamespace(
-        steps=[
-            types.SimpleNamespace(
-                content=[
-                    types.SimpleNamespace(
-                        annotations=[
-                            types.SimpleNamespace(
-                                type="word_info",
-                                text="健康",
-                                start_offset="0.200s",
-                                end_offset="0.700s",
-                            ),
-                            types.SimpleNamespace(
-                                type="word_info",
-                                text="です。",
-                                start_offset="0.720s",
-                                end_offset="1.200s",
-                            ),
-                            types.SimpleNamespace(
-                                type="word_info",
-                                text="毎日",
-                                start_offset="2.500s",
-                                end_offset="3.000s",
-                            ),
-                            types.SimpleNamespace(
-                                type="word_info",
-                                text="歩きます。",
-                                start_offset="3.050s",
-                                end_offset="3.800s",
-                            ),
-                        ]
-                    )
-                ]
-            )
-        ]
-    )
-    words = extract_word_annotations(fake_response)
-    assert len(words) == 4
-    segments = group_words_into_segments(words)
-    assert segments == [
-        {"start": 0.2, "end": 1.2, "text": "健康です。"},
-        {"start": 2.5, "end": 3.8, "text": "毎日歩きます。"},
-    ]
-
-
-def test_split_wav_into_chunks(tmp_path: Path) -> None:
-    wav_path = tmp_path / "sample_16k_mono.wav"
-    sample_rate = 16000
-    duration_sec = 5
-    with wave.open(str(wav_path), "wb") as wf:
-        wf.setnchannels(1)
-        wf.setsampwidth(2)
-        wf.setframerate(sample_rate)
-        wf.writeframes(b"\x00\x00" * (sample_rate * duration_sec))
-
-    # Shorter than chunk_duration_sec -> single chunk without copy
-    single = split_wav_into_chunks(wav_path, chunk_duration_sec=10.0)
-    assert single == [(0.0, wav_path)]
-
-    # Split 5s WAV into 2s chunks -> offsets 0.0, 2.0, 4.0
-    out_dir = tmp_path / "chunks"
-    chunks = split_wav_into_chunks(wav_path, chunk_duration_sec=2.0, out_dir=out_dir)
-    assert [offset for offset, _ in chunks] == [0.0, 2.0, 4.0]
-    for _, path in chunks:
-        assert path.is_file()
-
-
-def test_run_pipeline_end_to_end_with_mocked_gemini(
-    tmp_path: Path, monkeypatch: pytest.MonkeyPatch
-) -> None:
-    import transcribe_and_annotate as ta
-
-    # Create a 4-second 16kHz mono WAV so chunk_duration_sec=2.0 yields 2 chunks (offsets 0.0 and 2.0)
-    wav_path = tmp_path / "audio_16k_mono.wav"
-    sample_rate = 16000
-    with wave.open(str(wav_path), "wb") as wf:
-        wf.setnchannels(1)
-        wf.setsampwidth(2)
-        wf.setframerate(sample_rate)
-        wf.writeframes(b"\x00\x00" * (sample_rate * 4))
-
-    transcribe_calls: list[dict] = []
-    annotate_calls: list[dict] = []
-
-    class FakeTranscribeClient:
-        def __init__(self) -> None:
-            self.files = MagicMock()
-            self.files.upload.return_value = types.SimpleNamespace(
-                uri="https://generativelanguage.googleapis.com/v1beta/files/mock-audio",
-                mime_type="audio/wav",
-                name="files/mock-audio",
-            )
-            self.interactions = MagicMock()
-            self.interactions.create.side_effect = self._create
-
-        def _create(self, **kwargs):
-            transcribe_calls.append(kwargs)
-            return types.SimpleNamespace(
-                output_text="健康を維持します。",
-                steps=[
-                    types.SimpleNamespace(
-                        content=[
-                            types.SimpleNamespace(
-                                annotations=[
-                                    types.SimpleNamespace(
-                                        type="word_info",
-                                        text="健康を維持します。",
-                                        start_offset="0.200s",
-                                        end_offset="1.800s",
-                                    )
-                                ]
-                            )
-                        ]
-                    )
-                ],
-            )
-
-    class FakeAnnotateClient:
-        def __init__(self) -> None:
-            self.interactions = MagicMock()
-            self.interactions.create.side_effect = self._create
-
-        def _create(self, **kwargs):
-            annotate_calls.append(kwargs)
-            return types.SimpleNamespace(
-                output_text=json.dumps(
-                    {
-                        "segments": [
-                            {
-                                "index": 0,
-                                "text": "健康を維持します。",
-                                "zhTW": "維持健康。",
-                                "rubySegments": [
-                                    {
-                                        "surface": "健康",
-                                        "reading": "けんこう",
-                                        "pos": "名詞",
-                                        "gloss": "健康",
-                                        "aiHighlight": False,
-                                    },
-                                    {"surface": "を", "pos": "助詞"},
-                                    {
-                                        "surface": "維持",
-                                        "reading": "いじ",
-                                        "pos": "名詞・サ変",
-                                        "gloss": "維持",
-                                        "aiHighlight": True,
-                                    },
-                                    {"surface": "します。", "reading": "します。"},
-                                ],
-                            }
-                        ]
-                    },
-                    ensure_ascii=False,
-                )
-            )
-
-    def fake_factory(*, api_version: str | None = None):
-        return FakeTranscribeClient() if api_version == "v1beta" else FakeAnnotateClient()
-
-    monkeypatch.setattr(ta, "_create_genai_client", fake_factory)
-
-    out_path = ta.run_pipeline(
-        video_id="-abc1234567",
-        audio_path=wav_path,
-        repo_root=tmp_path,
-        chunk_duration_sec=2.0,
-    )
-    assert out_path == (tmp_path / "subtitles" / "-a" / "-abc1234567.json").resolve()
-    assert out_path.is_file()
-    assert len(transcribe_calls) == 2
-    assert all(c["model"] == "gemini-transcribe-1" for c in transcribe_calls)
-    assert len(annotate_calls) == 2
-    assert all(c["model"] == "gemini-helium" for c in annotate_calls)
-
-    written = json.loads(out_path.read_text(encoding="utf-8"))
-    assert written["videoId"] == "-abc1234567"
-    assert written["version"] == 1
-    assert len(written["segments"]) == 2
-    # Chunk 0: 0.2..1.8; Chunk 1 (+2.0 offset): 2.2..3.8
-    assert (written["segments"][0]["start"], written["segments"][0]["end"]) == (0.2, 1.8)
-    assert (written["segments"][1]["start"], written["segments"][1]["end"]) == (2.2, 3.8)
-    # Pure kana/particles compacted to surface only
-    assert written["segments"][0]["rubySegments"][1] == {"surface": "を"}
-    assert written["segments"][0]["rubySegments"][3] == {"surface": "します。"}
-
-
-# ---------------------------------------------------------------------------
-# 5. HMAC-SHA256 webhook signature generation & verification tests
+# 4. HMAC-SHA256 webhook signature generation & verification tests
 # ---------------------------------------------------------------------------
 
 
@@ -645,7 +429,7 @@ def test_webhook_failed_payload_and_send_headers(monkeypatch: pytest.MonkeyPatch
 
 
 # ---------------------------------------------------------------------------
-# 6. Sample static subtitle files integrity tests
+# 5. Sample static subtitle files integrity tests
 # ---------------------------------------------------------------------------
 
 
@@ -675,24 +459,29 @@ def test_sample_subtitle_files_are_valid_and_compacted(video_id: str) -> None:
 
 
 # ---------------------------------------------------------------------------
-# 7. GitHub Actions workflow YAML static security checks
+# 6. GitHub Actions workflow YAML static security checks
 # ---------------------------------------------------------------------------
 
 
-def test_transcribe_workflow_static_security() -> None:
-    wf_path = REPO_ROOT / ".github" / "workflows" / "transcribe.yml"
+def test_subtitle_callback_workflow_static_security() -> None:
+    # Ensure legacy Path B workflow and transcription script remain removed
+    assert not (REPO_ROOT / ".github" / "workflows" / "transcribe.yml").exists()
+    assert not (SCRIPTS_DIR / "transcribe_and_annotate.py").exists()
+
+    wf_path = REPO_ROOT / ".github" / "workflows" / "subtitle-callback.yml"
     assert wf_path.is_file()
     content = wf_path.read_text(encoding="utf-8")
     lines = content.splitlines()
 
-    # 1. Dual triggers: repository_dispatch (transcribe-video) + workflow_dispatch
-    assert "repository_dispatch:" in content
-    assert "transcribe-video" in content
+    # 1. Push trigger on subtitles/*/*.json + manual workflow_dispatch
+    assert "push:" in content
+    assert 'subtitles/*/*.json' in content
     assert "workflow_dispatch:" in content
 
-    # 2. Least-privilege permissions: contents: write only
-    assert re.search(r"permissions:\s*\n\s+contents:\s*write\b", content)
+    # 2. Least-privilege permissions: contents: read only
+    assert re.search(r"permissions:\s*\n\s+contents:\s*read\b", content)
     assert "actions: write" not in content
+    assert "contents: write" not in content
     assert "write-all" not in content
 
     # 3. ZERO ${{ ... }} interpolation inside any run: block
@@ -715,20 +504,12 @@ def test_transcribe_workflow_static_security() -> None:
                 bad_run_lines.append(f"line {idx}: {line.strip()}")
     assert not bad_run_lines, f"Forbidden ${{{{ ... }}}} inside run: block: {bad_run_lines}"
 
-    # 4. Strict VIDEO_ID allowlist check in Bash
+    # 4. Strict VIDEO_ID allowlist check in Bash + schema validator + webhook notifier
     assert "^[A-Za-z0-9_-]{11}$" in content
-
-    # 5. CLI option injection guard: yt-dlp with -- and full YouTube URL
-    assert '-- "https://www.youtube.com/watch?v=${VIDEO_ID}"' in content
-
-    # 6. ffmpeg 16kHz mono PCM conversion
-    assert "-ar 16000 -ac 1" in content
-
-    # 7. Always notifies webhook on success or failure
-    assert "if: always()" in content
+    assert "schema_validator" in content
     assert "scripts/notify_webhook.py" in content
 
-    # 8. Strict repository secret isolation (zero app DB / OAuth / PAT secrets)
+    # 5. Strict repository secret isolation (zero app DB / OAuth / PAT / Gemini secrets)
     forbidden_secrets = [
         "DATABASE_URL",
         "GOOGLE_CLIENT_ID",
@@ -736,6 +517,7 @@ def test_transcribe_workflow_static_security() -> None:
         "AUTH_SECRET",
         "ADMIN_EMAILS",
         "YOUTUBE_API_KEY",
+        "GEMINI_API_KEY",
         "SUBTITLES_GITHUB_TOKEN",
         "CRON_SECRET",
     ]
@@ -746,8 +528,8 @@ def test_transcribe_workflow_static_security() -> None:
                 f"Forbidden app secret {secret_name} found in {py_file.name}"
             )
 
-    # 9. S2 hardening: equals-sign binding for --video-id and persist-credentials: false
-    assert '--video-id="${VIDEO_ID}"' in content
+    # 6. S2 hardening: equals-sign binding for --video-id and persist-credentials: false
+    assert '--video-id="${vid}"' in content
     assert "persist-credentials: false" in content
 
 
